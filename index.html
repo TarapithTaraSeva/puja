@@ -1,1074 +1,350 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title data-lang-key="pageTitle">তাঁরা সেবা </title>
-
-    <script>
-        !function(f,b,e,v,n,t,s)
-        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-        n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t,s)}(window, document,'script',
-        'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '1712646426058496');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-        src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"
-    /></noscript>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
-
-    <style>
-        .input-focus:focus { outline: none;
-            box-shadow: 0 0 0 3px rgba(99,102,241,0.08);
-            border-color: rgba(99,102,241,0.8); }
-        @media (max-width: 640px) { .mobile-sticky 
-        {   position: sticky; bottom: 0; z-index: 40;
-                padding-bottom: env(safe-area-inset-bottom); } }        
-        /* Policy Modal Styling */
-        #policyContent h3{
-            font-size:18px;
-            font-weight:700;
-            margin-top:20px;
-            margin-bottom:10px;         }
-        #policyContent p{
-            margin-bottom:12px;     }
-        .policy-link{
-            color:#92400e;
-            cursor:pointer;     }
-        .policy-link:hover{
-            text-decoration:underline; } 
-			
-			.trust-strip{
-		  display:flex;
-		  flex-wrap:wrap;
-		  justify-content:center;
-		  gap:10px;
-		  margin:14px 10px;
-		}
-		.trust-item{
-		  display:flex;
-		  align-items:center;
-		  gap:5px;
-		  background:#fff;
-		  border:1px solid #e0e0e0;
-		  border-radius:20px;
-		  padding:6px 12px;
-		  font-size:13px;
-		  font-weight:500;
-		  color:#444;
-		  box-shadow:0 1px 3px rgba(0,0,0,0.05);
-		  white-space:nowrap;
-		}
-		/* মোবাইলে 2টো করে দেখাবে */
-		@media (max-width:640px){
-		  .trust-strip{
-			display:grid;
-			grid-template-columns:1fr 1fr;
-		  }
-		  .trust-item{
-			justify-content:center;
-			font-size:12px;
-			padding:7px 8px;
-		  }
-		}
-					
-					
-					.feature-strip{
-		  display:grid;
-		  grid-template-columns:repeat(4,1fr);
-		  gap:10px;
-		  margin:18px 0;
-		}
-		.feature-card{
-		  background:#fff;
-		  border:1px solid #f3e8d3;
-		  border-radius:12px;
-		  padding:12px 8px;
-		  text-align:center;
-		  box-shadow:0 2px 6px rgba(0,0,0,0.04);
-		}
-		.feature-icon{ font-size:22px; margin-bottom:4px; }
-		.feature-title{ font-size:12px; font-weight:700; color:#1f2937; line-height:1.3; }
-		.feature-sub{ font-size:11px; color:#6b7280; margin-top:2px; line-height:1.2; }
-		@media (max-width:640px){
-		  .feature-strip{ grid-template-columns:1fr 1fr; }
-		}
-			
-			
-			</style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tara Seva</title>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1712646426058496');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1712646426058496&ev=PageView&noscript=1" /></noscript>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<style>
+.input-focus:focus{outline:none;box-shadow:0 0 0 3px rgba(99,102,241,0.08);border-color:rgba(99,102,241,0.8);}
+.trust-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 10px;}
+.trust-item{display:flex;align-items:center;gap:5px;background:#fff;border:1px solid #e0e0e0;border-radius:20px;padding:6px 12px;font-size:13px;font-weight:500;color:#444;box-shadow:0 1px 3px rgba(0,0,0,0.05);white-space:nowrap;}
+@media(max-width:640px){.trust-strip{display:grid;grid-template-columns:1fr 1fr;}.trust-item{justify-content:center;font-size:12px;padding:7px 8px;}}
+.feature-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0;}
+.feature-card{background:#fff;border:1px solid #f3e8d3;border-radius:12px;padding:12px 8px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.04);}
+.feature-icon{font-size:22px;margin-bottom:4px;}
+.feature-title{font-size:12px;font-weight:700;color:#1f2937;line-height:1.3;}
+.feature-sub{font-size:11px;color:#6b7280;margin-top:2px;line-height:1.2;}
+@media(max-width:640px){.feature-strip{grid-template-columns:1fr 1fr;}}
+#policyContent h3{font-size:18px;font-weight:700;margin-top:20px;margin-bottom:10px;}
+#policyContent p{margin-bottom:12px;}
+.puja-card{border:2px solid #fef3c7;background:linear-gradient(180deg,#ffffff 0%,#fffbeb 100%);transition:all .25s ease;cursor:pointer;}
+.puja-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(245,158,11,.18);border-color:#fcd34d;}
+.puja-card.selected{border-color:#d97706;background:linear-gradient(180deg,#fffbeb 0%,#fef3c7 100%);box-shadow:0 16px 32px rgba(217,119,6,.25);}
+.select-btn{background:linear-gradient(90deg,#d97706,#f59e0b);transition:all .2s;}
+.select-btn:hover{transform:scale(1.03);background:linear-gradient(90deg,#92400e,#d97706);}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:9999;}
+.whatsapp-float img{width:36px;height:36px;}
+.whatsapp-float:hover{transform:scale(1.08);}
+.tick-icon{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:22px;height:22px;background:#10b981;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:bold;opacity:0;}
+.tick-icon.show{opacity:1;}
+.error-inline{color:#dc2626;font-size:11px;margin-top:4px;display:none;}
+.error-inline.show{display:block;}
+.input-error{border-color:#ef4444 !important;box-shadow:0 0 0 3px rgba(239,68,68,.15) !important;}
+</style>
 </head>
 <body class="bg-gradient-to-b from-amber-50 to-white min-h-screen text-slate-800">
-    <div class="max-w-3xl mx-auto p-6">
-        <header class="flex items-center justify-between gap-4 mb-4">
-            <div class="flex items-center gap-4">
-                <div class="w-16 h-16 rounded-full flex items-center justify-center shadow-lg overflow-hidden">
-                    <img src="https://i.postimg.cc/nc47s1WH/Picsart-25-08-13-08-50-19-974-2.jpg" alt="তারা সেবা লোগো" class="w-full h-full object-cover">    </div>
-                <div>
-                    <h1 class="text-2xl sm:text-3xl font-extrabold" data-lang-key="headerTitle">তাঁরা সেবা</h1>
-                    <p class="text-amber-700 mt-1 font-medium" data-lang-key="headerSubtitle">Bringing Ma Tara's blessings to your doorstep.</p>   </div>    </div>
-            <div class="flex-shrink-0">
-                <select id="langSelect" class="border rounded-md p-2 text-sm">
-                    <option value="bn">বাংলা</option>
-                    <option value="hi">हिंदी</option>
-                    <option value="en">English</option>    </select>    </div>     </header> 
-        <section class="bg-white rounded-2xl shadow p-5 mb-4">
-            
-			<!-- BANNER IMAGE - Tomar purono banner -->
-			<div style="width:100%; margin-bottom:12px; border-radius:16px; overflow:hidden; border:1px solid #fde68a;">
-			  <img src="images/banner.jpg" alt="Welcome to Tara Seva" style="width:100%; height:auto; display:block; object-fit:contain;">		 	</div>
+<div class="max-w-3xl mx-auto p-6">
+<header class="flex items-center gap-4 mb-4">
+<div class="w-16 h-16 rounded-full flex items-center justify-center shadow-lg overflow-hidden"><img src="https://i.postimg.cc/nc47s1WH/Picsart-25-08-13-08-50-19-974-2.jpg" alt="Tara Seva Logo" class="w-full h-full object-cover"></div>
+<div><h1 class="text-2xl sm:text-3xl font-extrabold">Tara Seva</h1><p class="text-amber-700 mt-1 font-medium">Bringing Maa Tara's blessings to your doorstep.</p></div>
+</header>
+<section class="bg-white rounded-2xl shadow p-5 mb-4">
+<div style="width:100%; margin-bottom:12px; border-radius:16px; overflow:hidden; border:1px solid #fde68a;">
+<img src="images/banner2.png" alt="Welcome to Tara Seva" style="width:100%; height:auto; display:block; object-fit:contain;">
+</div>
+<p style="text-align:center; font-size:13px; color:#444; line-height:22px; margin:10px 0 14px 0;">Welcome To The Sacred Zone of Maa Tara ! Choose your puja below.
+Add names & gotras for up to 5 people, pay securely, and receive Maa Tara's blessings. Prasad Box pujas include Free Home Delivery.</p>
+<div style="background:#e8f5e9; border:1px solid #c8e6c9; padding:10px 12px; border-radius:8px; font-size:14px; margin-bottom:18px; display:flex; align-items:center; gap:6px;"><span>✅</span><span>You will receive a <b>WhatsApp confirmation</b> once booking is complete</span></div>
+<div class="trust-strip">
+<div class="trust-item"><span>😊</span><span>3k+ Happy Devotees</span></div>
+<div class="trust-item"><span>🔒</span><span>100% Secure Payment</span></div>
+<div class="trust-item"><span>⭐</span><span>4.9/5 Rating</span></div>
+<div class="trust-item"><span>🙏</span><span>3k+ Puja Completed</span></div>
+</div>
+</section>
+<div id="step1Wrapper">
+<section class="bg-white rounded-2xl shadow p-5 mb-4">
+<p class="block text-sm font-medium text-slate-700 mb-3">Select Puja:</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="pujaCards">
+<div class="puja-card rounded-2xl p-5" data-puja="puja1" data-price="651">
+<div class="flex justify-between items-start"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-50 to-orange-100 flex items-center justify-center text-2xl border border-amber-100">🛕</div><span class="text-[10px] px-2.5 py-1 rounded-full font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">Free Delivery</span></div>
+<h3 class="font-extrabold text-[15px] mt-3 text-amber-950">Special Sankalp &amp; Anjali Puja</h3>
+<p class="text-amber-700 font-black text-2xl mt-1">₹ 651/-</p>
+<p class="text-[11px] text-slate-600 mt-1">Full Family Sankalp Puja</p>
+<button class="select-btn w-full mt-4 text-white py-2.5 rounded-xl font-bold text-sm">SELECT THIS PUJA</button>
+</div>						<!--
+<div class="puja-card rounded-2xl p-5" data-puja="puja4" data-price="751">
+<div class="flex justify-between items-start"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-100 to-yellow-200 flex items-center justify-center text-2xl border border-amber-200">🌺</div><span class="text-[10px] px-2.5 py-1 rounded-full font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">Free Delivery</span></div>
+<h3 class="font-extrabold text-[15px] mt-3 text-amber-950">Special Singer Anjali &amp; Yagyahuti Puja</h3>
+<p class="text-amber-700 font-black text-2xl mt-1">₹ 751/-</p>
+<p class="text-[11px] text-slate-600 mt-1">Special Singer Anjali &amp; Yagyahuti Puja — ₹ 751/-</p>
+<button class="select-btn w-full mt-4 text-white py-2.5 rounded-xl font-bold text-sm">SELECT THIS PUJA</button>
+</div>			  -->
+<div class="puja-card rounded-2xl p-5" data-puja="puja2" data-price="1111">
+<div class="flex justify-between items-start"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-100 to-yellow-200 flex items-center justify-center text-2xl border border-amber-200">👑</div><span class="text-[10px] px-2.5 py-1 rounded-full font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">Free Delivery</span></div>
+<h3 class="font-extrabold text-[15px] mt-3 text-amber-950">Special Sheetal Bhog Nivedan Singer</h3>
+<p class="text-amber-700 font-black text-2xl mt-1">₹ 1111/-</p>
+<p class="text-[11px] text-slate-600 mt-1">Special Sheetal Bhog Nivedan Singer — ₹ 1111/-</p>
+<button class="select-btn w-full mt-4 text-white py-2.5 rounded-xl font-bold text-sm">SELECT THIS PUJA</button>
+</div>
+<div class="puja-card rounded-2xl p-5" data-puja="puja3" data-price="301">
+<div class="flex justify-between items-start"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-50 to-orange-100 flex items-center justify-center text-2xl border border-amber-100">📸</div><span class="text-[10px] px-2.5 py-1 rounded-full font-bold bg-amber-50 text-amber-800 border border-amber-200">WhatsApp</span></div>
+<h3 class="font-extrabold text-[15px] mt-3 text-amber-950">Maha Amabasya Naam Sankalpa Puja</h3>
+<p class="text-amber-700 font-black text-2xl mt-1">₹ 301/-</p>
+<p class="text-[11px] text-slate-600 mt-1">Maha Amabasya Naam Sankalpa Puja — ₹ 301/-</p>
+<button class="select-btn w-full mt-4 text-white py-2.5 rounded-xl font-bold text-sm">SELECT THIS PUJA</button>
+</div>
+</div>
+<div id="pujaDetails" class="mt-4 hidden"><div class="prose prose-sm max-w-none text-slate-700"><h3 id="pujaTitle" class="text-lg font-semibold"></h3><p id="pujaPrice" class="text-amber-600 font-bold"></p><div id="pujaInclusions" class="mt-2 text-sm bg-amber-50 p-4 rounded-md border"></div><div id="pujaCourier" class="mt-2 text-sm bg-white p-3 rounded-md border"></div></div></div>
+</section>
+<section id="contactSection" class="bg-white rounded-2xl shadow p-5 mb-4 hidden">
+<h4 class="text-lg font-semibold mb-4">Step 1 - WhatsApp, Name &amp; Gotra</h4>
+<div class="space-y-4">
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="whatsappField">Enter Your WhatsApp Number <span class="text-red-500">*</span></label><div style="position:relative;"><div class="flex rounded-md shadow-sm"><span class="inline-flex items-center px-3 rounded-l-md border border-r-0 border-gray-300 bg-gray-50 text-gray-500 text-sm font-semibold select-none">+91</span><input type="tel" id="whatsappField" class="w-full border rounded-r-md p-3 input-focus" placeholder="Enter 10-digit WhatsApp number" maxlength="10"></div><div id="whatsappTick" class="tick-icon">✓</div></div><div id="whatsappErrorMsg" class="error-inline">Please enter a valid 10-digit WhatsApp number.</div></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="nameField">Your Full Name <span class="text-red-500">*</span></label><input type="text" id="nameField" class="w-full border rounded-md p-3 input-focus" placeholder="Name"></div>
+</div>
+</section>
+<section id="membersSection" class="bg-white rounded-2xl shadow p-5 mb-4 hidden">
+<h4 class="text-lg font-semibold mb-2">Enter Names &amp; Gotras</h4>
+<p class="text-sm text-slate-600 mb-4">You can enter names and gotras for up to 5 individuals (at least one name and gotra required)</p>
+<div id="membersContainer" class="space-y-3"></div>
+<div class="mt-4"><button type="button" id="addMemberBtn" class="inline-flex items-center text-sm font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 px-4 py-2 rounded-lg border border-amber-200 transition-colors"><span class="mr-1 text-base">+</span><span>+</span></button></div>
+</section>
+<div id="step1Actions" class="hidden"><div class="bg-white rounded-2xl shadow p-5 mb-4"><button id="nextBtn" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-semibold py-3 rounded-md">Next →</button><p id="nextHint" class="text-[11px] text-center text-slate-500 mt-2"></p></div></div>
+</div>
+<div id="step2Wrapper" class="hidden">
+<section class="bg-white rounded-2xl shadow p-5 mb-4">
+<h4 class="text-lg font-semibold mb-2">Enter Your Home Address</h4>
+<p class="text-sm text-slate-600 mb-2">Complete address is required for courier delivery of Prasad and Aashirwad box (Free Delivery).</p>
+<div class="space-y-3">
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="contactField">Contact Phone Number</label><div class="flex rounded-md shadow-sm"><span class="inline-flex items-center px-3 rounded-l-md border border-r-0 border-gray-300 bg-gray-50 text-gray-500 text-sm font-semibold select-none">+91</span><input type="tel" id="contactField" class="w-full border rounded-r-md p-3 input-focus" placeholder="Skip if it is the same as the WhatsApp number." maxlength="10"></div></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="emailField">Email ID</label><input type="email" id="emailField" class="w-full border rounded-md p-3 input-focus" placeholder="Your Email ID "></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="villTownField">Village/City</label><input type="text" id="villTownField" class="w-full border rounded-md p-3 input-focus" placeholder="Village/City"></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="roadLaneField">Road/Lane</label><input type="text" id="roadLaneField" class="w-full border rounded-md p-3 input-focus" placeholder="Road/Lane (Optional)"></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="landmarkField">Landmark</label><input type="text" id="landmarkField" class="w-full border rounded-md p-3 input-focus" placeholder="Nearby famous place/Landmark"></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="districtField">District</label><input type="text" id="districtField" class="w-full border rounded-md p-3 input-focus" placeholder="Enter your district name"></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="stateSelect">State</label><select id="stateSelect" class="w-full border rounded-md p-3 input-focus"><option value="">-- Select State --</option><option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option><option value="Andhra Pradesh">Andhra Pradesh</option><option value="Arunachal Pradesh">Arunachal Pradesh</option><option value="Assam">Assam</option><option value="Bihar">Bihar</option><option value="Chandigarh">Chandigarh</option><option value="Chhattisgarh">Chhattisgarh</option><option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option><option value="Delhi">Delhi</option><option value="Goa">Goa</option><option value="Gujarat">Gujarat</option><option value="Haryana">Haryana</option><option value="Himachal Pradesh">Himachal Pradesh</option><option value="Jammu and Kashmir">Jammu and Kashmir</option><option value="Jharkhand">Jharkhand</option><option value="Karnataka">Karnataka</option><option value="Kerala">Kerala</option><option value="Ladakh">Ladakh</option><option value="Lakshadweep">Lakshadweep</option><option value="Madhya Pradesh">Madhya Pradesh</option><option value="Maharashtra">Maharashtra</option><option value="Manipur">Manipur</option><option value="Meghalaya">Meghalaya</option><option value="Mizoram">Mizoram</option><option value="Nagaland">Nagaland</option><option value="Odisha">Odisha</option><option value="Puducherry">Puducherry</option><option value="Punjab">Punjab</option><option value="Rajasthan">Rajasthan</option><option value="Sikkim">Sikkim</option><option value="Tamil Nadu">Tamil Nadu</option><option value="Telangana">Telangana</option><option value="Tripura">Tripura</option><option value="Uttar Pradesh">Uttar Pradesh</option><option value="Uttarakhand">Uttarakhand</option><option value="West Bengal">West Bengal</option></select></div>
+<div><label class="block text-sm font-medium text-slate-700 mb-1" for="pinCodeField">Pin Code</label><input type="text" id="pinCodeField" class="w-full border rounded-md p-3 input-focus" placeholder="Six-digit Pin Code" maxlength="6"></div>
+</div>
+</section>
+<div class="bg-white rounded-2xl shadow p-5 mb-4"><p class="text-sm text-slate-700 mb-3">After filling all the empty fields, send the puja by making the payment below.</p><button id="payBtn" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-semibold py-3 rounded-md">Make Payment &amp; Complete Puja Submission Process</button><button id="backBtn" class="w-full mt-3 bg-white border border-amber-200 text-amber-900 font-semibold py-2.5 rounded-md">← Back</button></div>
+</div>
+<div id="messageArea" class="mb-4"></div>
+<footer class="text-center text-xs text-slate-500 mt-8 border-t pt-5">
+<div class="feature-strip">
+<div class="feature-card"><div class="feature-icon">📸</div><div class="feature-title">Puja Proof in 48 Hours</div><div class="feature-sub">Get photos on WhatsApp</div></div>
+<div class="feature-card"><div class="feature-icon">🎓</div><div class="feature-title">Verified &amp; Experienced Priests</div><div class="feature-sub">Lineage &amp; Agama Trained</div></div>
+<div class="feature-card"><div class="feature-icon">📜</div><div class="feature-title">100% Vedic Rituals</div><div class="feature-sub">Complete Sankalpa as per Shastra</div></div>
+<div class="feature-card"><div class="feature-icon">🛕</div><div class="feature-title">At Sacred Tarapith Temple</div><div class="feature-sub">Puja at Maa Tara Temple itself</div></div>
+</div>
+<div class="mb-3"><span>© 2025 Tara Seva - Tarapith, Tara Seva     -      Call / Wapp- 7001531377 </span></div>
+<div class="flex flex-wrap justify-center gap-4 text-sm"><a href="#" onclick="openPolicy('terms')" class="text-amber-700 hover:underline">Terms &amp; Conditions</a><a href="#" onclick="openPolicy('privacy')" class="text-amber-700 hover:underline">Privacy Policy</a><a href="#" onclick="openPolicy('refund')" class="text-amber-700 hover:underline">Refund &amp; Cancellation Policy</a><a href="#" onclick="openPolicy('shipping')" class="text-amber-700 hover:underline">Shipping &amp; Delivery Policy</a></div>
+</footer>
+</div>
+<div id="policyModal" class="fixed inset-0 bg-black/60 hidden z-50 flex items-center justify-center p-4"><div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-hidden shadow-2xl"><div class="flex justify-between items-center p-5 border-b"><h2 id="policyTitle" class="text-xl font-bold text-slate-800"></h2><button onclick="closePolicy()" class="text-slate-500 hover:text-red-500 text-2xl">&times;</button></div><div id="policyContent" class="p-6 overflow-y-auto max-h-[75vh] text-sm text-slate-700 leading-7"></div></div></div>
+<div id="customAlertModal" class="fixed inset-0 bg-black/60 hidden z-50 flex items-center justify-center p-4"><div class="bg-white rounded-xl max-w-md w-full shadow-2xl overflow-hidden transform transition-all scale-100"><div id="customAlertHeader" class="bg-amber-600 p-4 flex items-center gap-2"><span class="text-white text-xl font-bold">⚠</span><h3 id="customAlertTitle" class="text-lg font-bold text-white">Attention</h3></div><div class="p-6"><p id="customAlertText" class="text-slate-700 text-sm leading-6 font-medium"></p></div><div class="p-4 bg-slate-50 border-t flex justify-end gap-3"><button id="customAlertCancelBtn" class="hidden px-4 py-2 border rounded-md text-sm text-slate-600 hover:bg-slate-100 font-medium transition-colors"> </button><button id="customAlertOkBtn" class="px-5 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded-md text-sm font-medium transition-colors">OK</button></div></div></div>
+<script>
+const RAZORPAY_KEY = "rzp_live_TXtyAadxkHV8X3";
+const GOOGLE_SHEET_WEBAPP = "https://script.google.com/macros/s/AKfycbydjLdVA2A080MvdhNWST6Nak0CG2cTN1bhjGBXm51VcP5g4GrFDnf_cL9u0W3j5Izyow/exec";
+// ===== VISITOR TRACKING - ONE VISITOR = ONE ROW =====
+const SESSION_KEY = 'tara_seva_session_id';
+function getSessionId(){
+  try{
+    let sid = sessionStorage.getItem(SESSION_KEY);
+    if(!sid){
+      sid = 'VIS-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2,6).toUpperCase();
+      sessionStorage.setItem(SESSION_KEY, sid);
+    }
+    return sid;
+  }catch(e){ return 'VIS-' + Date.now() + '-' + Math.floor(Math.random()*9999); }
+}
+const SESSION_ID = getSessionId();
+function getUTM(){
+  try{
+    const p = new URLSearchParams(window.location.search);
+    const utm = [];
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(k=>{
+      const v = p.get(k);
+      if(v) utm.push(k+'='+v);
+    });
+    return utm.join(' | ');
+  }catch(e){ return ''; }
+}
+const UTM_STR = getUTM();
+let lastTrackSent = 0;
+let trackTimer = null;
+async function trackStep(status, extra){
+  try{
+    const fd = collectFormDataForTracking();
+    const payload = {
+      status: status,
+      session_id: SESSION_ID,
+      utm: UTM_STR,
+      puja: (extra && extra.puja) || fd.pujaTitle || '',
+      amount: (extra && extra.amount) || fd.amountINR || '',
+      payment_id: (extra && extra.payment_id) || '',
+      members: JSON.stringify(fd.members || []),
+      name: fd.name || '',
+      contact: fd.contact ? '+91'+fd.contact : '',
+      email: fd.email || '',
+      address: fd.address || '',
+      whatsapp: fd.whatsapp ? '+91'+fd.whatsapp : '',
+      timestamp: new Date().toISOString(),
+      last_update: new Date().toISOString()
+    };
+    if(extra){
+      for(const k in extra){ if(k!=='puja' && k!=='amount' && k!=='payment_id') payload[k]=extra[k]; }
+    }
+    // Don't send empty VISITED twice in 2 sec
+    const now = Date.now();
+    if(status==='VISITED' && (now - lastTrackSent) < 2000) return;
+    lastTrackSent = now;
+    await postToGoogleSheet(payload);
+  }catch(e){ console.log('track error', e); }
+}
+function collectFormDataForTracking(){
+  try{
+    if(!selectedPuja) return {pujaTitle:'', amountINR:'', members:[], name:'', contact:'', email:'', address:'', whatsapp:''};
+    return collectFormData();
+  }catch(e){
+    return {pujaTitle:'', amountINR:'', members:[], name:'', contact:'', email:'', address:'', whatsapp:''};
+  }
+}
+function debounceTrack(status, extra, delay){
+  if(trackTimer) clearTimeout(trackTimer);
+  trackTimer = setTimeout(()=>{ trackStep(status, extra); }, delay || 800);
+}
 
-			<p style="text-align:center; font-size:13px; color:#444; line-height:22px; margin:10px 0 14px 0;">
-				আপনার নাম ও গোত্রে তারাপীঠ মন্দিরে নিত্য পূজা হবে। পরের ধাপে ১-৫ জনের নাম ও গোত্র দিয়ে পেমেন্ট করুন, প্রসাদ ও আশীর্বাদ বক্স ফ্রি ডেলিভারিতে বাড়িতে পৌঁছে যাবে।				</p>
-			<!-- 2. WhatsApp কনফার্মেশন লাইন -->
-			<div style="background:#e8f5e9; border:1px solid #c8e6c9; padding:10px 12px; border-radius:8px; font-size:14px; margin-bottom:18px; display:flex; align-items:center; gap:6px;">
-				<span>✅</span>
-				<span id="whatsapp-confirm-text">বুকিং সম্পন্ন হলেই <b>WhatsApp এ কনফার্মেশন</b> চলে যাবে</span>
-			</div>
-				<!-- Trust Badges Strip -->
-		<div class="trust-strip">
-			<div class="trust-item">
-				<span>😊</span>
-				<span data-lang-key="badge_happy">3k+ খুশি ভক্ত</span>
-			</div>
-			<div class="trust-item">
-				<span>🔒</span>
-				<span data-lang-key="badge_secure">100% সুরক্ষিত পেমেন্ট</span>
-			</div>
-			<div class="trust-item">
-				<span>⭐</span>
-				<span data-lang-key="badge_rating">4.9/5 গড় রেটিং</span>
-			</div>
-			<div class="trust-item">
-				<span>🙏</span>
-				<span data-lang-key="badge_puja">3k+ পূজা সম্পন্ন</span>
-			</div>
-		</div>
-		</section>
-        <section class="bg-white rounded-2xl shadow p-5 mb-4">
-            <label class="block text-sm font-medium text-slate-700 mb-2" data-lang-key="pujaSelectLabel"> পুজো নির্বাচন করুন:</label>
-            <select id="pujaSelect" class="w-full border rounded-md p-3 input-focus" aria-label="পুজো নির্বাচন">
-                <option value="" data-lang-key="selectPujaPlaceholder">--  নির্বাচন করতে এখানে স্পর্শ করুন --</option>
-                <option value="puja1" data-price="551" data-lang-key="puja1Option">স্পেশাল অঞ্জলী ও যজ্ঞাহুতি পূজা — ₹ 551/-</option>
-                <option value="puja2" data-price="751" data-lang-key="puja2Option">স্পেশাল সিঙ্গার অঞ্জলী ও যজ্ঞহুতি পূজা — ₹ 751/-</option>
-                <option value="puja3" data-price="1111" data-lang-key="puja3Option">স্পেশাল শীতল ভোগ নিবেদন সিঙ্গার — ₹ 1111/-</option>
-                <option value="puja4" data-price="301" data-lang-key="puja4Option">মহা অমাবস্যা নাম সংকল্প পুজো — ₹ 301/-</option>   </select>
-            <div id="pujaDetails" class="mt-3 hidden">
-                <div class="prose prose-sm max-w-none text-slate-700">
-                    <h3 id="pujaTitle" class="text-lg font-semibold"></h3>
-                    <p id="pujaPrice" class="text-amber-600 font-bold"></p>
-                    <div id="pujaInclusions" class="mt-2 text-sm bg-amber-50 p-4 rounded-md border"></div>
-                    <div id="pujaCourier" class="mt-2 text-sm bg-white p-3 rounded-md border"></div>   </div>   </div>
-        </section>
-        <section id="membersSection" class="bg-white rounded-2xl shadow p-5 mb-4 hidden">
-            <h4 class="text-lg font-semibold mb-2" data-lang-key="membersSectionTitle">আপনাদের নাম ও গোত্র লিখুন</h4>
-            <p class="text-sm text-slate-600 mb-4" data-lang-key="membersSectionSubtitle">আপনি চাইলে ৫ জন পর্যন্ত নাম ও গোত্র লিখতে পারেন (কমপক্ষে একজনের নাম ও গোত্র লিখুন)</p>
-            <div id="membersContainer" class="space-y-3"></div>
-            <div class="mt-4">
-                <button type="button" id="addMemberBtn" class="inline-flex items-center text-sm font-semibold text-amber-700 hover:text-amber-800 bg-amber-50 hover:bg-amber-100 px-4 py-2 rounded-lg border border-amber-200 transition-colors">
-                    <span class="mr-1 text-base">+</span> <span data-lang-key="addMoreBtnText">+</span>
-                </button>
-            </div>
-        </section>
-        <section id="addressSection" class="bg-white rounded-2xl shadow p-5 mb-4 hidden">
-            <h4 class="text-lg font-semibold mb-2" data-lang-key="addressSectionTitle">আপনার বাড়ির ঠিকানা লিখুন</h4>
-            <p class="text-sm text-slate-600 mb-2" data-lang-key="addressSectionSubtitle">প্রসাদ ও আশীর্বাদ বক্স কুরিয়ার করার জন্য সম্পূর্ণ ঠিকানা প্রয়োজন।</p>
-            <div class="space-y-3">
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="nameField" data-lang-key="fullNameLabel" data-is-mandatory="true">আপনার পুরো নাম</label>
-                    <input type="text" id="nameField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="namePlaceholder" placeholder="নাম" required>     </div>
-                <div class="mt-3">
-                <label class="block text-sm font-medium text-slate-700 mb-1" for="whatsappField" data-lang-key="whatsappLabel" data-is-mandatory="true">আপনার হোয়াটসঅ্যাপ নম্বর লিখুন</label>
-                <div class="flex rounded-md shadow-sm">
-                    <span class="inline-flex items-center px-3 rounded-l-md border border-r-0 border-gray-300 bg-gray-50 text-gray-500 text-sm font-semibold select-none">+91</span>
-                    <input type="tel" id="whatsappField" class="w-full border rounded-r-md p-3 input-focus" data-lang-placeholder-key="whatsappPlaceholder" placeholder="১০ অঙ্কের হোয়াটসঅ্যাপ নম্বর দিন" required pattern="[6-9][0-9]{9}" maxlength="10">
-                </div> </div> 
-				<div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="contactField" data-lang-key="contactLabel" data-is-mandatory="false">যোগাযোগের ফোন নম্বর</label>
-                    <div class="flex rounded-md shadow-sm">
-                        <span class="inline-flex items-center px-3 rounded-l-md border border-r-0 border-gray-300 bg-gray-50 text-gray-500 text-sm font-semibold select-none">+91</span>
-                        <input type="tel" id="contactField" class="w-full border rounded-r-md p-3 input-focus" data-lang-placeholder-key="phonePlaceholder" placeholder="যোগাযোগের ও হোয়াটসঅ্যাপ নম্বরের একই হলে এড়িয়ে যান।"  pattern="[6-9][0-9]{9}" maxlength="10">
-                    </div> </div> 
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="emailField" data-lang-key="emailLabel" data-is-mandatory="false">ইমেইল আইডি</label>
-                    <input type="email" id="emailField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="emailPlaceholder" placeholder="আপনার ইমেইল আইডি ">   </div>
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="villTownField" data-lang-key="villTownLabel" data-is-mandatory="false">গ্রাম/শহর</label>
-                    <input type="text" id="villTownField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="villTownPlaceholder" placeholder="গ্রাম/শহর" >   </div>
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="roadLaneField" data-lang-key="roadLaneLabel" data-is-mandatory="false">রাস্তা/লেন</label>
-                    <input type="text" id="roadLaneField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="roadLanePlaceholder" placeholder="রাস্তা/লেন (ঐচ্ছিক)">   </div>
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="landmarkField" data-lang-key="landmarkLabel" data-is-mandatory="false">ল্যান্ডমার্ক</label>
-                    <input type="text" id="landmarkField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="landmarkPlaceholder" placeholder="কাছাকাছি বিখ্যাত স্থান/ল্যান্ডমার্ক" >
-                </div>
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="districtField" data-lang-key="districtLabel" data-is-mandatory="false">জেলা</label>
-                    <input type="text" id="districtField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="districtPlaceholder" placeholder="আপনার জেলার নাম লিখুন" >
-                </div>
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="stateSelect" data-lang-key="stateLabel" data-is-mandatory="false">রাজ্য</label>
-                    <select id="stateSelect" class="w-full border rounded-md p-3 input-focus" >
-                        <option value="" data-lang-key="selectStatePlaceholder">-- রাজ্য নির্বাচন করুন --</option>
-                        <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
-                        <option value="Andhra Pradesh">Andhra Pradesh</option>
-                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
-                        <option value="Assam">Assam</option>
-                        <option value="Bihar">Bihar</option>
-                        <option value="Chandigarh">Chandigarh</option>
-                        <option value="Chhattisgarh">Chhattisgarh</option>
-                        <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option>
-                        <option value="Delhi">Delhi</option>
-                        <option value="Goa">Goa</option>
-                        <option value="Gujarat">Gujarat</option>
-                        <option value="Haryana">Haryana</option>
-                        <option value="Himachal Pradesh">Himachal Pradesh</option>
-                        <option value="Jammu and Kashmir">Jammu and Kashmir</option>
-                        <option value="Jharkhand">Jharkhand</option>
-                        <option value="Karnataka">Karnataka</option>
-                        <option value="Kerala">Kerala</option>
-                        <option value="Ladakh">Ladakh</option>
-                        <option value="Lakshadweep">Lakshadweep</option>
-                        <option value="Madhya Pradesh">Madhya Pradesh</option>
-                        <option value="Maharashtra">Maharashtra</option>
-                        <option value="Manipur">Manipur</option>
-                        <option value="Meghalaya">Meghalaya</option>
-                        <option value="Mizoram">Mizoram</option>
-                        <option value="Nagaland">Nagaland</option>
-                        <option value="Odisha">Odisha</option>
-                        <option value="Puducherry">Puducherry</option>
-                        <option value="Punjab">Punjab</option>
-                        <option value="Rajasthan">Rajasthan</option>
-                        <option value="Sikkim">Sikkim</option>
-                        <option value="Tamil Nadu">Tamil Nadu</option>
-                        <option value="Telangana">Telangana</option>
-                        <option value="Tripura">Tripura</option>
-                        <option value="Uttar Pradesh">Uttar Pradesh</option>
-                        <option value="Uttarakhand">Uttarakhand</option>
-                        <option value="West Bengal">West Bengal</option>
-                    </select>
-                </div>
-                <div>
-                    <label class="block text-sm font-medium text-slate-700 mb-1" for="pinCodeField" data-lang-key="pinCodeLabel" data-is-mandatory="false">পিন কোড</label>
-                    <input type="text" id="pinCodeField" class="w-full border rounded-md p-3 input-focus" data-lang-placeholder-key="pinCodePlaceholder" placeholder="ছয় অঙ্কের পিন কোড"  pattern="[0-9]{6}" maxlength="6">
-                </div>
-            </div>   </section>
-        <div id="paymentArea" class="hidden">
-            <div class="bg-white rounded-2xl shadow p-5 mb-4">
-                <p class="text-sm text-slate-700 mb-3" data-lang-key="paymentIntro">সমস্ত ফাঁকা জায়গা গুলি পূরণ করার পরে নিচে পেমেন্ট করে পুজো পাঠান।</p>
-                <button id="payBtn" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-semibold py-3 rounded-md" data-lang-key="payButton">
-                    পেমেন্ট করুন ও পুজো পাঠানোর প্রক্রিয়া সম্পূর্ণ করুন     </button>
-               				
-				</div>
-
-				</div>
-        <div id="messageArea" class="mb-4"></div>
-        <footer class="text-center text-xs text-slate-500 mt-8 border-t pt-5">
-		
-		
-								<!-- Puja Features - Payment এর নিচে -->
-		<div class="feature-strip">
-		  <div class="feature-card">
-			<div class="feature-icon">📸</div>
-			<div class="feature-title" data-lang-key="feature_proof_title">48 ঘণ্টার মধ্যে পূজা প্রমাণ</div>
-			<div class="feature-sub" data-lang-key="feature_proof_sub">WhatsApp এ ছবি পাবেন</div>
-		  </div>
-		  <div class="feature-card">
-			<div class="feature-icon">🎓</div>
-			<div class="feature-title" data-lang-key="feature_priest_title">যাচাইকৃত ও অভিজ্ঞ পুরোহিত</div>
-			<div class="feature-sub" data-lang-key="feature_priest_sub">বংশ পরম্পরা ও আগম প্রশিক্ষিত</div>
-		  </div>
-		  <div class="feature-card">
-			<div class="feature-icon">📜</div>
-			<div class="feature-title" data-lang-key="feature_vedic_title">100% বৈদিক রীতি</div>
-			<div class="feature-sub" data-lang-key="feature_vedic_sub">শাস্ত্র মেনে সম্পূর্ণ সংকল্প</div>
-		  </div>
-		  <div class="feature-card">
-			<div class="feature-icon">🛕</div>
-			<div class="feature-title" data-lang-key="feature_temple_title">পবিত্র তারাপীঠ মন্দিরে</div>
-			<div class="feature-sub" data-lang-key="feature_temple_sub">মা তাঁরা মন্দিরেই পূজা</div>
-		  </div>
-		</div>
-		
-		
-            <div class="mb-3">
-                <span data-lang-key="footerText">
-                    © 2025 Tara Seva - Tarapith, West Bengal, India  </span>   </div>
-
-            <div class="flex flex-wrap justify-center gap-4 text-sm">
-                <a href="#" onclick="openPolicy('terms')" class="text-amber-700 hover:underline">
-                    Terms & Conditions  </a>
-                <a href="#" onclick="openPolicy('privacy')" class="text-amber-700 hover:underline">
-                    Privacy Policy  </a>
-                <a href="#" onclick="openPolicy('refund')" class="text-amber-700 hover:underline">
-                    Refund & Cancellation Policy    </a>
-                <a href="#" onclick="openPolicy('shipping')" class="text-amber-700 hover:underline">
-                    Shipping & Delivery Policy  </a>   </div>  </footer> 
-    </div>
-
-    <!-- POLICY MODAL -->
-    <div id="policyModal" class="fixed inset-0 bg-black/60 hidden z-50 flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-hidden shadow-2xl">
-            <div class="flex justify-between items-center p-5 border-b">
-                <h2 id="policyTitle" class="text-xl font-bold text-slate-800"></h2>
-                <button onclick="closePolicy()" class="text-slate-500 hover:text-red-500 text-2xl">
-                    &times;
-                </button>
-            </div>
-            <div id="policyContent" class="p-6 overflow-y-auto max-h-[75vh] text-sm text-slate-700 leading-7">
-            </div>   </div>  </div>
-
-    <!-- NEW CUSTOM ALERTS AND CONFIRMATION POPUP BOX -->
-    <div id="customAlertModal" class="fixed inset-0 bg-black/60 hidden z-50 flex items-center justify-center p-4">
-        <div class="bg-white rounded-xl max-w-md w-full shadow-2xl overflow-hidden transform transition-all scale-100">
-            <div id="customAlertHeader" class="bg-amber-600 p-4 flex items-center gap-2">
-                <span class="text-white text-xl font-bold">⚠️</span>
-                <h3 id="customAlertTitle" class="text-lg font-bold text-white">মনোযোগ দিন</h3>
-            </div>
-            <div class="p-6">
-                <p id="customAlertText" class="text-slate-700 text-sm leading-6 font-medium"></p>
-            </div>
-            <div id="customAlertFooter" class="p-4 bg-slate-50 border-t flex justify-end gap-3">
-                <button id="customAlertCancelBtn" class="hidden px-4 py-2 border rounded-md text-sm text-slate-600 hover:bg-slate-100 font-medium transition-colors"> করুন</button>
-                <button id="customAlertOkBtn" class="px-5 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded-md text-sm font-medium transition-colors">ঠিক আছে</button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        const translations = {
-            bn: {
-                pageTitle: "তাঁরা সেবা ",
-                headerTitle: "তাঁরা সেবা",
-                headerSubtitle: "Bringing Maa Tara's blessings to your doorstep.",
-                welcomeMessage: "স্বাগতম! নিচ থেকে আপনার পছন্দের পুজো নির্বাচন করুন। পরবর্তী ধাপে আপনার ১-৫ জন ব্যক্তির নাম ও গোত্র দেওয়ার অপশন আসবে এবং তারপর পেমেন্ট করতে পারবেন এবং আমরা আপনার বাড়িতে প্রসাদ ও আশীর্বাদ বক্স কুরিয়ার মাধ্যমে ডেলিভারি করে দেব (ফ্রি ডেলিভারি) যদি তারাপীঠ মন্দিরে আপনার পূর্ব পরিচিত কোনো পুরোহিত থাকে তাহলে মন্দিরের প্রচলিত নিয়ম অনুসারে তার সঙ্গে যোগাযোগ করুন । এবং আমাদের মাধ্যমে পুজো দিতে ইচ্ছুক ভক্তগণ নিচের থেকে পুজো নির্বাচন করুন ।",
-                whatsapp_confirmation: "বুকিং সম্পন্ন হলেই <b>WhatsApp এ কনফার্মেশন</b> চলে যাবে",
-				badge_happy: "3k+ খুশি ভক্ত",
-			  badge_secure: "100% সুরক্ষিত পেমেন্ট",
-			  badge_rating: "4.9/5 গড় রেটিং",
-			  badge_puja: "3k+ পূজা সম্পন্ন",
-				pujaSelectLabel: "পুজো নির্বাচন করুন :",
-                selectPujaPlaceholder: "--  নির্বাচন করতে এখানে স্পর্শ করুন --",
-                puja1Option: "স্পেশাল অঞ্জলী ও যজ্ঞাহুতি পূজা — ₹ 551/-",
-                puja2Option: "স্পেশাল সিঙ্গার অঞ্জলী ও যজ্ঞহুতি পূজা — ₹ 751/-",
-                puja3Option: "স্পেশাল শীতল ভোগ নিবেদন সিঙ্গার — ₹ 1111/-",
-                puja4Option: "মহা অমাবস্যা নাম সংকল্প পুজো — ₹ 301/-",
-                pujaPriceText: "মূল্য:",
-                membersSectionTitle: "আপনাদের নাম ও গোত্র লিখুন",
-                membersSectionSubtitle: "আপনি চাইলে ৫ জন পর্যন্ত নাম ও গোত্র লিখতে পারেন (কমপক্ষে একজনের নাম ও গোত্র লিখুন)",
-                nameInputPlaceholder: "পুরো নাম লিখুন",
-                gotraInputPlaceholder: "গোত্র লিখুন (যদি নেই ফাঁকা রাখুন)",
-                addMoreBtnText: "+",
-                addressSectionTitle: "আপনার বাড়ির ঠিকানা লিখুন",
-                addressSectionSubtitle: "প্রসাদ ও আশীর্বাদ বক্স কুরিয়ার করার জন্য সম্পূর্ণ ঠিকানা প্রয়োজন।",
-                fullNameLabel: "আপনার পুরো নাম",
-                contactLabel: "যোগাযোগের ফোন নম্বর",
-                emailLabel: "ইমেইল আইডি",
-                villTownLabel: "গ্রাম/শহর",
-                roadLaneLabel: "রাস্তা/লেন",
-                landmarkLabel: "ল্যান্ডমার্ক",
-                districtLabel: "জেলা",
-                stateLabel: "রাজ্য",
-                pinCodeLabel: "পিন কোড",
-                whatsappLabel: "আপনার হোয়াটসঅ্যাপ নম্বর লিখুন",
-                namePlaceholder: "নাম",
-                phonePlaceholder: "যোগাযোগের ও হোয়াটসঅ্যাপ নম্বরের একই হলে এড়িয়ে যান।",
-                emailPlaceholder: "আপনার ইমেইল আইডি ",
-                villTownPlaceholder: "গ্রাম/শহর",
-                roadLanePlaceholder: "রাস্তা/লেন (ঐচ্ছিক)",
-                landmarkPlaceholder: "কাছাকাছি বিখ্যাত স্থান/ল্যান্ডমার্ক",
-                districtPlaceholder: "আপনার জেলার নাম লিখুন",
-                selectStatePlaceholder: "-- রাজ্য নির্বাচন করুন --",
-                pinCodePlaceholder: "ছয় অঙ্কের পিন কোড",
-                whatsappPlaceholder: "১০ অঙ্কের হোয়াটসঅ্যাপ নম্বর দিন",
-                pinCodeError: "দয়া করে একটি সঠিক ৬-সংখ্যার পিন কোড দিন।",
-                whatsappError: "দয়া করে একটি সঠিক ১০-সংখ্যার হোয়াটসঅ্যাপ নম্বর দিন।",
-                contactNumberError: "দয়া করে একটি সঠিক ১০-সংখ্যার ফোন নম্বর দিন।",
-                paymentIntro: "সমস্ত ফাঁকা জায়গা গুলি পূরণ করার পরে নিচে পেমেন্ট করে পুজো পাঠান।",
-                payButton: "পেমেন্ট করুন ও পুজো পাঠানোর প্রক্রিয়া সম্পূর্ণ করুন",
-				feature_proof_title: "48 ঘণ্টার মধ্যে পূজা প্রমাণ",
-			feature_proof_sub: "WhatsApp এ ছবি পাবেন",
-			feature_priest_title: "যাচাইকৃত ও অভিজ্ঞ পুরোহিত",
-			feature_priest_sub: "বংশ পরম্পরা ও আগম প্রশিক্ষিত",
-			feature_vedic_title: "100% বৈদিক রীতি",
-			feature_vedic_sub: "শাস্ত্র মেনে সম্পূর্ণ সংকল্প",
-			feature_temple_title: "পবিত্র তারাপীঠ মন্দিরে",
-			feature_temple_sub: "মা তাঁরা মন্দিরেই পূজা",
-                confirmMsg: (pujaTitle, amount) => `আপনি পুজোর জন্য '${pujaTitle}' (₹${amount}) পেমেন্ট করতে যাচ্ছেন। ?`,
-                successMsg: "আপনার পূজো সফলভাবে পাঠানো হয়েছে। খুব শিগগিরই আমরা আপনার সাথে যোগাযোগ করবো এবং পূজো সম্পন্ন হওয়ার পর আপনার প্রসাদ ও আশীর্বাদ বক্স আপনার দেওয়া ঠিকানায় কুরিয়ার করা হবে।",
-                paymentFailedMsg: "পেমেন্ট বাতিল বা ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
-                paymentPopupLoading: "Razorpay পেমেন্ট পপ-আপ লোড হচ্ছে... অনুগ্রহ করে পপ-আপটি বন্ধ করবেন না।",
-                googleSheetError: "পেমেন্ট বিচ্যুত হয়েছে, যান্ত্রিক গলোযোগের জন্য অ্যাডমিন পোর্টালে আপনার পেমেন্টটি ঠিকঠাক পৌঁছায়নি । যদি আপনার ব্যাঙ্ক থেকে টাকা না কেটেছে তাহলে পুনরায় চেষ্টা করুন অথবা যদি আপনার ব্যাঙ্ক থেকে টাকা কেটে নিয়েছে তাহলে আপনি এটার স্ক্রিনশট ও পেমেন্টের স্ক্রিনশট নিয়ে ও আপনার পার্সোনাল ডিটেলস ও এড্রেস লিখে 7001531377 এই নম্বরে হোয়াটস্যাপ এডমিনকে জানান। আপনার চিন্তার কোনো কারণ নেই অ্যাডমিন খুব জলদি সমাধান করে দেবে।",
-                unknownError: "পেমেন্টে ত্রুটি হয়েছে। পরে আবার চেষ্টা করুন।",
-                validationPujaSelect: "দয়া করে একটি পুজো নির্বাচন করুন।",
-                validationMinMembers: "দয়া করে অন্তত একজনের নাম ও গোত্র লিখুন।",
-                validationFullName: "দয়া করে আপনার সম্পূর্ণ নাম দিন প্রসাদ ও আশীর্বাদ বক্স কুরিয়ার করার জন্য।",
-                validationContact: "দয়া করে যোগাযোগের ফোন নম্বর দিন।",
-                validationVillTown: "দয়া করে গ্রাম/শহর দিন।",
-                validationLandmark: "দয়া করে ল্যান্ডমার্ক দিন।",
-                validationDistrict: "দয়া করে জেলার নাম দিন।",
-                validationState: "দয়া করে রাজ্য নির্বাচন করুন।",
-                validationPinCode: "দয়া করে পিন কোড দিন。",
-                footerText: "© 2025 তাঁরা সেৱা - তারাপীঠ, তাঁরা সেৱা       -      Call / Wapp- 7001531377",
-                alertTitle: "সতর্কবার্তা",
-                confirmTitle: "নিশ্চিত করুন",
-                okBtnText: "হ্যাঁ",
-                cancelBtnText: "",
-                pujaDetailsContent: {
-                    puja1: {
-                        title: "স্পেশাল অঞ্জলী ও যজ্ঞাহুতি পূজা",
-                        inclusions: `<p> তাঁরা মায়ের এই  বিশেষ পূজায় আপনাদের নাম, গোত্র এবং সংকল্প অনুসারে পূজা করা হবে। যা আপনার এবং আপনার পরিবারের সুখ ও সমৃদ্ধির জন্য নিবেদন করা হবে। একাধিক ব্রাহ্মণ দ্বারা মন্ত্র পাঠ ও হোম যজ্ঞ করা হবে। শত্রুদমন, বাধা নিবারণ এবং সার্বিক সুরক্ষার জন্য অত্যন্ত ফলদায়ক। পূজার পর বিশেষ প্রার্থনা করা হবে। সাথে থাকবে মঙ্গলদীপ প্রজ্জ্বলন ও আপনাকে প্রসাদ পাঠানোর ব্যবস্থা।</p><strong>পুজোর উপকরণ:</strong><ul><li>১) আপনার নাম ও গোত্র</li><li>২) ফুল, সিঁদুর, আলতা, সুগন্ধী তেল</li><li>৩) পেঁড়া ও ফল</li><li>৪) ধাগা, চূড়নী</li><li>৫) কারণ (মদ)</li><li>৬) যোগ্যার সরঞ্জাম এবং অন্যান্য সামগ্রী</li></ul>`,
-                        courier: `<strong>আপনার বাড়িতে যা পৌঁছাবে (কুরিয়ারে):</strong><ol><li>শুকনো প্রসাদ</li><li>পুজোর চূড়নী </li><li>পুজোর ধাগা</li><li>পুষ্প আশীর্বাদ</li><li> সিঁদুর তিলক</li><li>যজ্ঞ তিলক</li><li>দানা মিষ্টান্ন /পেঁড়া (শুকনো)</li><li>এবং অন্যান্য সামগ্রী</li></ol>`    },
-                    puja2: {
-                        title: "স্পেশাল সিঙ্গার অঞ্জলী ও যজ্ঞহুতি পূজা",
-                        inclusions: `<p>তাঁরা মায়ের এই  বিশেষ পূজায় আপনাদের নাম, গোত্র এবং সংকল্প অনুসারে পূজা করা হবে। যা আপনার এবং আপনার পরিবারের সুখ ও সমৃদ্ধির জন্য নিবেদন করা হবে। একাধিক ব্রাহ্মণ দ্বারা মন্ত্র পাঠ ও হোম যজ্ঞ করা হবে। শত্রুদমন, বাধা নিবারণ এবং সার্বিক সুরক্ষার জন্য অত্যন্ত ফলদায়ক। পূজার পর বিশেষ প্রার্থনা করা হবে। সাথে থাকবে মঙ্গলদীপ প্রজ্জ্বলন ও আপনাকে প্রসাদ পাঠানোর ব্যবস্থা।</p><strong>পুজোর উপকরণ:</strong><ul><li>১) আপনার নাম ও গোত্র</li><li>২) ফুল, সিঁদুর, আলতা, সুগন্ধী তেল</li><li>৩) পেঁড়া ও ফল</li><li>৪) ধাগা, চূড়নী</li><li>৫) কারণ (মদ)</li><li>৬) যোগ্যার সরঞ্জাম এবং অন্যান্য সামগ্রী</li></ul>`,
-                        courier: `<strong>আপনার বাড়িতে যা পৌঁছাবে (কুরিয়ারে):</strong><ol><li>মা তারার ছবি</li><li>শুকনো প্রসাদ</li><li>পুজোর চূড়নী </li><li>পুজোর ধাগা</li><li>পুষ্প আশীর্বাদ</li><li> সিঁদুর তিলক</li><li>যজ্ঞ তিলক</li><li>দানা মিষ্টান্ন /পেঁড়া (শুকনো) </li><li>কারণ প্রসাদ (মদ)</li><li>এবং অন্যান্য সামগ্রী</li></ol>`    },
-                    puja3: {
-                        title: "স্পেশাল শীতল ভোগ নিবেদন সিঙ্গার অঞ্জলী ও যজ্ঞহুতি পূজা",
-                        inclusions: `<p>তাঁরা মায়ের এই  বিশেষ পূর্ণ লগ্নে মা তারাকে শীতল ভোগ নিবেদন করা হবে। আপনার নাম, গোত্র এবং সংকল্প অনুসারে পূজা করা হবে। একাধিক ব্রাহ্মণ দ্বারা মন্ত্র পাঠ ও হোম যজ্ঞ করা হবে। শত্রুদমন, বাধা নিবারণ এবং সার্বিক সুরক্ষার জন্য অত্যন্ত ফলদায়ক। পূজার পর বিশেষ প্রার্থনা করা হবে। সাথে থাকবে মঙ্গলদীপ প্রজ্জ্বলন ও আপনাকে প্রসাদ পাঠানোর ব্যবস্থা।</p><strong>পুজোর উপকরণ:</strong><ul><li>১) আপনার নাম ও গোত্র</li><li>২) ফুল ও ১০৮ জবা ফুলের মালা, সিঁদুর, আলতা, সুগন্ধী তেল, অস্বগন্ধা</li><li>৩) পেঁড়া ও ফল</li><li>৪) ধাগা, চূড়নী</li><li>৫) কারণ (মদ)</li><li>৬) যোগ্যার সরঞ্জাম</li><li>৭) শীতল ভোগের পরাত নিবেদন এবং অন্যান্য সামগ্রী</li></ul>`,
-                        courier: `<strong>আপনার বাড়িতে যা পৌঁছাবে (কুরিয়ারে):</strong><ol><li>মা তারার ছবি (বড়)</li><li>শুকনো প্রসাদ</li><li>পুজোর চূড়নী </li><li>পুজোর ধাগা</li><li>পুষ্প আশীর্বাদ</li><li> সিঁদুর তিলক</li><li>যজ্ঞ তিলক</li><li> অস্বাগন্ধা তিলক</li><li>দানা মিষ্টান্ন /পেঁড়া (শুকনো) </li><li>কারণ প্রসাদ (মদ)</li><li>মা তারার লকেট (পেনডেন্ট)</li><li>এবং অন্যান্য সামগ্রী</li></ol>`    },
-                    puja4: {
-                        title: "মহা অমাবস্যা নাম সংকল্প পুজো",
-                        inclusions: `<p>তাঁরা মায়ের এই  বিশেষ পূর্ণ লগ্নে আপনার নাম, গোত্র সংকল্প  করা হবে  ও আপনার নাম, গোত্র দ্বারা পূজা  নিবেদন করা হবে。 একাধিক ব্রাহ্মণ দ্বারা মন্ত্র পাঠ করা হবে। শত্রুদমন, বাধা নিবারণ এবং সার্বিক সুরক্ষার জন্য অত্যন্ত ফলদায়ক। পূজার পর বিশেষ প্রার্থনা করা হবে। </p><strong>পুজোর উপকরণ:</strong><ul><li>১) আপনার নাম ও গোত্র</li><li>২)  জবা ফুল , সিঁদুর, আলতা, সুগন্ধী তেল, অস্বগন্ধা</li><li>৩) পেঁড়া ও ফল</li><li>৪) কারণ (মদ) এবং অন্যান্য সামগ্রী</li>`,
-                        courier: `<strong>আপনার কাছে যা পৌঁছাবে (হোয়াটসঅ্যাপ):</strong><ol><li>মা তারার ছবি </li><li> পুজো করার ছবি ও মা তারার মহা অমাবস্যা পূজার ভিডিও </li></ol>`   }    }
-            },
-            hi: {
-                pageTitle: "तारा सेवा ",
-                headerTitle: "तारा सेवा",
-                headerSubtitle: "Bringing Maa Tara's blessings to your doorstep.",
-                welcomeMessage: "स्वागत है! कृपया नीचे दिए गए विकल्पों में से अपनी पसंद की पूजा चुनें। अगले चरण में, आपको 1 से 5 लोगों के नाम और *गोत्र* (वंश) की जानकारी देने और पेमेंट पूरा करने का विकल्प मिलेगा; इसके बाद हम कूरियर के ज़रिए आपके घर पर *प्रसाद* और आशीर्वाद बॉक्स पहुंचा देंगे (मुफ़्त डिलीवरी)। अगर आप तारापीठ मंदिर के किसी पुजारी को पहले से जानते हैं, तो कृपया मंदिर की स्थापित परंपराओं के अनुसार उनसे सीधे संपर्क करें। जो भक्त हमारे माध्यम से पूजा करवाना चाहते हैं, वे नीचे दिए गए विकल्पों में से पूजा चुन सकते हैं।",
-                whatsapp_confirmation: "बुकिंग पूरी होते ही <b>WhatsApp पर कन्फर्मेशन</b> भेजा जाएगा",
-				 badge_happy: "3k+ खुश भक्त",
-			  badge_secure: "100% सुरक्षित पेमेंट",
-			  badge_rating: "4.9/5 औसत रेटिंग",
-			  badge_puja: "3k+ पूजा संपन्न",
-				pujaSelectLabel: " पूजा चुनें:",
-                selectPujaPlaceholder: "-- पूजा का चयन करने के लिए यहां टैप करें --",
-                puja1Option: "स्पेशल अंजलि और यज्ञाहुति पूजा — ₹ 551/-",
-                puja2Option: "स्पेशल शृंगार अंजलि और यज्ञाहुति पूजा — ₹ 751/-",
-                puja3Option: "स्पेशल शीतल भोग निवेदन शृंगार — ₹ 1111/-",
-                puja4Option: "महा अमावस्या नाम संकल्प पूजा — ₹ 301/-",
-                pujaPriceText: "मूल्य:",
-                membersSectionTitle: "अपने नाम और गोत्र लिखें",
-                membersSectionSubtitle: "आप 5 लोगों तक के नाम और गोत्र लिख सकते हैं (कम से कम एक व्यक्ति का नाम और गोत्र लिखें)",
-                nameInputPlaceholder: "पूरा नाम लिखें",
-                gotraInputPlaceholder: "गोत्र लिखें (यदि नहीं है तो खाली छोड़ें)",
-                addMoreBtnText: "+",
-                addressSectionTitle: "अपना घर का पता लिखें",
-                addressSectionSubtitle: "प्रसाद और आशीर्वाद बॉक्स कूरियर करने के लिए पूरा पता आवश्यक है।",
-                fullNameLabel: "आपका पूरा नाम",
-                contactLabel: "संपक फ़ोन नंबर",
-                emailLabel: "ईमेल आईडी",
-                villTownLabel: "गाँव/शहर",
-                roadLaneLabel: "सड़क/गली",
-                landmarkLabel: "लैंडमार्क",
-                districtLabel: "जिला",
-                stateLabel: "राज्य",
-                pinCodeLabel: "पिन कोड",
-                whatsappLabel: "अपना व्हाट्सएप नंबर लिखें",
-                namePlaceholder: "नाम",
-                phonePlaceholder: "अगर कॉन्टैक्ट नंबर और WhatsApp नंबर एक ही हैं, तो इसे छोड़ दें।",
-                emailPlaceholder: "आपकी ईमेल आईडी ",
-                villTownPlaceholder: "गाँव/शहर",
-                roadLanePlaceholder: "सड़क/गली (वैकल्पिक)",
-                landmarkPlaceholder: "निकटवर्ती प्रसिद्ध स्थान/लैंडमार्क",
-                districtPlaceholder: "अपने जिले का नाम लिखें",
-                selectStatePlaceholder: "-- राज्य चुनें --",
-                pinCodePlaceholder: "छह अंकों का पिन कोड",
-                whatsappPlaceholder: "10 अंकों का व्हाट्सएप नंबर दर्ज करें",
-                pinCodeError: "कृपया सही 6-अंकीय पिन कोड डालें।",
-                whatsappError: "कृपया सही 10-अंकीय व्हाट्सएप नंबर डालें।",
-                contactNumberError: "कृपया सही 10-अंकीय फ़ोन नंबर डालें।",
-                paymentIntro: "सभी खाली जगहें भरने के बाद, नीचे भुगतान करके पूजा भेजें।",
-                payButton: "भुगतान करें और पूजा भेजने की प्रक्रिया पूरी करें",
-				feature_proof_title: "48 घंटे में पूजा प्रमाण",
-			feature_proof_sub: "WhatsApp पर फोटो मिलेगी",
-			feature_priest_title: "सत्यापित और अनुभवी पुरोहित",
-			feature_priest_sub: "वंश परंपरा और आगम प्रशिक्षित",
-			feature_vedic_title: "100% वैदिक विधि",
-			feature_vedic_sub: "शास्त्र अनुसार पूर्ण संकल्प",
-			feature_temple_title: "पवित्र तारापीठ मंदिर में",
-			feature_temple_sub: "माँ तारा मंदिर में ही पूजा",
-                confirmMsg: (pujaTitle, amount) => `आप पूजा के लिए '${pujaTitle}' (₹${amount}) का भुगतान करने जा रहे हैं। `,
-                successMsg: "आपकी  पूजा सफलतापूर्वक भेजी गई है। हम जल्द ही आपसे संपर्क करेंगे और पूजा पूरी होने के बाद आपका प्रसाद और आशीर्वाद बॉक्स आपके दिए गए पते पर कूरियर किया जाएगा।",
-                paymentFailedMsg: "भुगतान रद्द या असफल हो गया। कृपया पुनः प्रयास करें।",
-                paymentPopupLoading: "रेजरपे पेमेंट पॉप-अप लोड हो रहा है... कृपया पॉप-अप को बंद न करें।",
-                googleSheetError: "तकनीकी खराबी के कारण पेमेंट ठीक से प्रोसेस नहीं हो पाया और एडमिन पोर्टल तक नहीं पहुँचा। अगर आपके बैंक अकाउंट से पैसे नहीं कटे हैं, तो कृपया दोबारा कोशिश करें। हालाँकि, अगर पैसे कट गए हैं, तो कृपया ट्रांज़ैक्शन का स्क्रीनशॉट लें, अपनी पर्सनल जानकारी और पता उसमें शामिल करें, और यह जानकारी WhatsApp पर 7001531377 नंबर पर एडमिन को भेज दें। चिंता करने की कोई ज़रूरत नहीं है; एडमिन जल्द ही इस समस्या को हल कर देंगे।",
-                unknownError: "भुगतान में त्रुटि हुई। कृपया बाद में पुनः प्रयास करें।",
-                validationPujaSelect: "कृपया एक पूजा का चयन करें।",
-                validationMinMembers: "कृपया कम से कम एक व्यक्ति का नाम और गोत्र लिखें।",
-                validationFullName: "कृपया अपना पूरा नाम दें।",
-                validationContact: "कृपया संपर्क फ़ोन नंबर दें।",
-                validationVillTown: "कृपया गाँव/शहर दें।",
-                validationLandmark: "कृपया लैंडमार्ग दें।",
-                validationDistrict: "कृपया जिले का नाम दें।",
-                validationState: "कृपया राज्य चुनें।",
-                validationPinCode: "कृपया पिन कोड दें।",
-                alertTitle: "चेतावनी",
-                confirmTitle: "पुष्टि करें",
-                okBtnText: "ठीक है",
-                cancelBtnText: "",
-                pujaDetailsContent: {
-                    puja1: {
-                        title: "स्पेशल अंजलि और यज्ञाहुति पूजा",
-                        inclusions: `<p>माँ तारा की विशेष पूजा। इस पूजा में आपके नाम, गोत्र और संकल्प के अनुसार पूजा की जाएगी। जो आपके और आपकी परिवार की सुख और समृद्धि के लिए अर्पित होगी। कई ब्राह्मणों द्वारा मंत्र पाठ और होम यज्ञ किया जाएगा। शत्रु दमन, बाधा निवारण और समग्र सुरक्षा के लिए अत्यंत फलदायी। पूजा के बाद विशेष प्रार्थना की जाएगी। साथ ही मंगलदीप प्रज्जवलन और आपको प्रसाद भेजने की व्यवस्था होगी।</p><strong>पूजा की सामग्री:</strong><ul><li>1) आपका नाम और गोत्र</li><li>2) फूल, सिंदूर, अलता, सुगंधित तेल</li><li>3) पेड़ा और फल</li><li>4) धागा, चूड़नी</li><li>5) कारण (मदिरा)</li><li>6) यज्ञ के उपकरण और अन्य सामग्री</li></ul>`,
-                        courier: `<strong>आपके घर जो पहुंचेगा (कूरियर द्वारा):</strong><ol><li>सूखा प्रसाद</li><li>पवित्र पूजा चूर्णी </li><li>पवित्र पूजा धागा </li><li>पुष्प आशीर्वाद </li><li>सिंदूर तिलक</li><li>यज्ञ तिलक</li><li>सूखी दाना मिठाई / या पेड़ा</li><li>और अन्य वस्तुएं</li></ol>`    },
-                    puja2: {
-                        title: "स्पेशल शृंगार अंजलि और यज्ञाहुति पूजा",
-                        inclusions: `<p> माँ तारा की विशेष पूजा। इस पूजा में आपके नाम, गोत्र और संकल्प के अनुसार पूजा की जाएगी। जो आपके और आपके परिवार की सुख और समृद्धि के लिए अर्पित होगी। कई ब्राह्मणों द्वारा मंत्र पाठ और होम यज्ञ किया जाएगा। शत्रु दमन, बाधा निवारण और समग्र सुरक्षा के लिए अत्यंत फलदायी। पूजा के बाद विशेष प्रार्थना की जाएगी। साथ ही मंगलदीप प्रज्जवलन और आपको प्रसाद भेजने की व्यवस्था होगी।</p><strong>पूजा की सामग्री:</strong><ul><li>1) आपका नाम और गोत्र</li><li>2) फूल, सिंदूर, अलता, सुगंधित तेल</li><li>3) पेड़ा और फल</li><li>4) धागा, चूड़नी</li><li>5) कारण (मदिरा)</li><li>6) यज्ञ के उपकरण और अन्य सामग्री</li></ul>`,
-                        courier: `<strong>आपके घर जो पहुंचेगा (कूरियर द्वारा):</strong><ol><li>माता तारा की तस्वीर</li><li>सूखा प्रसाद</li><li>पूजा में इस्तेमाल होने वाली चुनरी</li><li>पूजा में इस्तेमाल होने वाला पवित्र धागा</li><li>पुष्प-आशीर्वाद (फूलों के रूप में आशीर्वाद)</li><li>सिंदूर का तिलक</li><li>यज्ञ का तिलक</li><li>सूखी मिठाइयाँ (जैसे पेड़े)</li><li>करण प्रसाद (अनुष्ठान के तौर पर दी जाने वाली मदिरा)</li><li>और अन्य सामग्री</li></ol>`        },
-                    puja3: {
-                        title: "स्पेशल शीतल भोग निवेदन शृंगार अंजलि और यज्ञाहुति पूजा",
-                        inclusions: `<p> पूर्ण लग्न में माँ तारा को शीतल भोग अर्पित किया जाएगा। आपके नाम, गोत्र और संकल्प के अनुसार पूजा की जाएगी। कई ब्राह्मणों द्वारा मंत्र पाठ और होम यज्ञ किया जाएगा। शत्रु दमन, बाधा निवारण और समग्र सुरक्षा के लिए यह अत्यंत फलदायी। पूजा के बाद विशेष प्रार्थना की जाएगी। साथ ही मंगलदीप प्रज्जवलन और आपको प्रसाद भेजने की व्यवस्था होगी।</p><strong>पूजा की सामग्री:</strong><ul><li>1) आपका नाम और गोत्र</li><li>2) फूल और 108 जवा फूल की माला, सिंदूर, अलता, सुगंधित तेल, अश्वगंधा</li><li>3) पेड़ा और फल</li><li>4) धागा, चूड़नी</li><li>5) कारण (मदिरा)</li><li>6) यज्ञ के उपकरण</li><li>7) शीतल भोग का परात निवेदन और अन्य सामग्री</li></ul>`,
-                        courier: `<strong>आपके घर जो पहुंचेगा (कूरियर द्वारा):</strong><ol><li>माँ तारा की तस्वीर (बड़ी)</li><li>सूखा प्रसाद</li><li>पूजा में इस्तेमाल होने वाली चुनरी (पवित्र वस्त्र/दुपट्टा)</li><li>पूजा में इस्तेमाल होने वाला धागा (पवित्र धागा)</li><li>पुष्प आशीर्वाद (आशीर्वादित फूल)</li><li>सिंदूर का तिलक</li><li>यज्ञ तिलक</li><li>अश्वगंधा तिलक</li><li>सूखी मिठाइयाँ (पेड़े)</li><li>करण प्रसाद (अनुष्ठान के रूप में दी जाने वाली मदिरा)</li><li>माँ तारा का लॉकेट (पेंडेंट)</li><li>और अन्य सामग्री</li></ol>`                    },
-                    puja4: {
-                        title: "महा अमावस्या नाम संकल्प पूजा ",
-                        inclusions: `<p> माँ को समर्पित इस शुभ अवसर पर, आपके नाम और *गोत्र* (वंश) का उपयोग करके एक *संकल्प* (पवित्र प्रतिज्ञा) लिया जाएगा और आपके नाम से पूजा की जाएगी। कई ब्राह्मणों द्वारा मंत्रों का जाप किया जाएगा। यह अनुष्ठान शत्रुओं का नाश करने, बाधाओं को दूर करने और हर तरह की सुरक्षा सुनिश्चित करने के लिए बहुत असरदार है। पूजा के बाद एक विशेष प्रार्थना की जाएगी।</p><strong>पूजा की सामग्री:</strong><ul><li>1) आपका नाम और गोत्र</li><li>2) गुड़हल के फूल, सिंदूर, *अल्ता* (लाल रंग), सुगंधित तेल और अश्वगंधा</li><li>3) पेड़ा और फल</li><li>4) धागा</li><li>5) कारण (मदिरा) और अन्य सामग्री</li></ul>`,
-                        courier: `<strong>आपको क्या मिलेगा (WhatsApp):</strong><ol><li>माँ तारा की तस्वीर </li><li>अनुष्ठान की तस्वीरें और माँ तारा की *महा अमावस्या पूजा* का वीडियो</li></ol>`   }    }
-            },
-            en: {
-                pageTitle: "Tara Seva",
-                headerTitle: "Tara Seva",
-                headerSubtitle: "Bringing Maa Tara's blessings to your doorstep.",
-                welcomeMessage: "Welcome! Select your preferred puja below. In the next step, you will have the option to provide the names and gotras of 1-5 individuals, followed by payment and get Prasad and Aashirwad box at your doorstep (Free Delivery) If you are already acquainted with a priest at the Tarapith Temple, please contact him in accordance with the temple's established customs. Devotees wishing to offer puja through us may select their preferred puja from the options below..",
-                whatsapp_confirmation: "You will receive a <b>WhatsApp confirmation</b> once booking is complete",
-				 badge_happy: "3k+ Happy Devotees",
-			  badge_secure: "100% Secure Payment",
-			  badge_rating: "4.9/5 Rating",
-			  badge_puja: "3k+ Puja Completed",
-				pujaSelectLabel: "Select Puja:",
-                selectPujaPlaceholder: "-- Tap here To Select Puja --",
-                puja1Option: "Special Anjali & Yagyahuti Puja — ₹ 551/-",
-                puja2Option: "Special Singer Anjali & Yagyahuti Puja — ₹ 751/-",
-                puja3Option: "Special Sheetal Bhog Nivedan Singer — ₹ 1111/-",
-                puja4Option: "Maha Amabasya Naam Sankalpa Puja — ₹ 301/-",
-                pujaPriceText: "Price:",
-                membersSectionTitle: "Enter Names & Gotras",
-                membersSectionSubtitle: "You can enter names and gotras for up to 5 individuals (at least one name and gotra required)",
-                nameInputPlaceholder: "Enter Full Name",
-                gotraInputPlaceholder: "Enter Gotra (Leave blank if none)",
-                addMoreBtnText: "+",
-                addressSectionTitle: "Enter Your Home Address",
-                addressSectionSubtitle: "Complete address is required for courier delivery of Prasad and Aashirwad box (Free Delivery).",
-                fullNameLabel: "Your Full Name",
-                contactLabel: "Contact Phone Number",
-                emailLabel: "Email ID",
-                villTownLabel: "Village/City",
-                roadLaneLabel: "Road/Lane",
-                landmarkLabel: "Landmark",
-                districtLabel: "District",
-                stateLabel: "State",
-                pinCodeLabel: "Pin Code",
-                whatsappLabel: "Enter Your WhatsApp Number",
-                namePlaceholder: "Name",
-                phonePlaceholder: "Skip if it is the same as the WhatsApp number.",
-                emailPlaceholder: "Your Email ID ",
-                villTownPlaceholder: "Village/City",
-                roadLanePlaceholder: "Road/Lane (Optional)",
-                landmarkPlaceholder: "Nearby famous place/Landmark",
-                districtPlaceholder: "Enter your district name",
-                selectStatePlaceholder: "-- Select State --",
-                pinCodePlaceholder: "Six-digit Pin Code",
-                whatsappPlaceholder: "Enter 10-digit WhatsApp number",
-                pinCodeError: "Please enter a valid 6-digit pin code.",
-                whatsappError: "Please enter a valid 10-digit WhatsApp number.",
-                contactNumberError: "Please enter a valid 10-digit phone number.",
-                paymentIntro: "After filling all the empty fields, send the puja by making the payment below.",
-                payButton: "Make Payment & Complete Puja Submission Process",
-				feature_proof_title: "Puja Proof in 48 Hours",
-			feature_proof_sub: "Get photos on WhatsApp",
-			feature_priest_title: "Verified & Experienced Priests",
-			feature_priest_sub: "Lineage & Agama Trained",
-			feature_vedic_title: "100% Vedic Rituals",
-			feature_vedic_sub: "Complete Sankalpa as per Shastra",
-			feature_temple_title: "At Sacred Tarapith Temple",
-			feature_temple_sub: "Puja at Maa Tara Temple itself",
-                confirmMsg: (pujaTitle, amount) => `You are about to make a payment of ₹${amount} for '${pujaTitle}' Puja.`,
-                successMsg: "Your Puja has been successfully submitted. We will contact you soon and after the puja is completed, your Prasad and Aashirwad box will be couriered to your provided address.",
-                paymentFailedMsg: "Payment cancelled or failed. Please try again.",
-                paymentPopupLoading: "Razorpay payment pop-up is loading... Please do not close the pop-up.",
-                googleSheetError: "The payment failed to process correctly due to a technical glitch and did not reach the admin portal. If the amount has not been deducted from your bank account, then please try again. However, if the money has been deducted, please take a screenshot of the transaction, include your personal details and address, and send this information to the admin via WhatsApp at 7001531377. There is no need to worry; the admin will resolve the issue promptly.",
-                unknownError: "Payment failed due to an error. Please try again later.",
-                validationPujaSelect: "Please select a puja.",
-                validationMinMembers: "Please enter at least one name and gotra.",
-                validationFullName: "Please provide your full name.",
-                validationContact: "Please provide a contact phone number.",
-                validationVillTown: "Please provide village/city.",
-                validationLandmark: "Please provide a landmark.",
-                validationDistrict: "Please provide a district name.",
-                validationState: "Please select a state.",
-                validationPinCode: "Please provide a pin code.",
-                footerText: "© 2025 Tara Seva - Tarapith, Tara Seva     -      Call / Wapp- 7001531377 ",
-                alertTitle: "Attention",
-                confirmTitle: "Confirm",
-                okBtnText: "OK",
-                cancelBtnText: "",
-                pujaDetailsContent: {
-                    puja1: {
-                        title: "Special Anjali & Yagyahuti Puja",
-                        inclusions: `<p>Special puja of Maa Tara. In this puja, the rituals will be performed according to your name, gotra, and resolve. This will be offered for the happiness and prosperity of you and your family. Mantras and Homa Yagya will be performed by multiple Brahmins. It is highly beneficial for overcoming enemies, removing obstacles, and overall protection. Special prayers will be offered after the puja. This includes lighting Mangaldeep and arranging for Prasad delivery to you.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Flowers, Sindoor, Alta, Fragrant Oil</li><li>3) Peda & Fruits</li><li>4) Dhaga, Chudani</li><li>5) Karan (alcohol)</li><li>6) Yagya equipment and other items</li></ul>`,
-                        courier: `<strong>What you will receive at your home (via courier):</strong><ol><li>Dry Prasad</li><li>Puja Churni (sacred cloth)</li><li>Puja Thread </li><li>Pushpa Ashirvad </li><li>Sindoor Tilak</li><li>Yagga Tilak</li><li>Dana sweets or Peda</li><li>And other items</li></ol>`    },
-                    puja2: {
-                        title: "Special Singer Anjali & Yagyahuti Puja",
-                        inclusions: `<p>Special puja of Maa Tara. In this puja, the rituals will be performed according to your name, gotra, and resolve. This will be offered for the happiness and prosperity of you and your family. Mantras and Homa Yagya will be performed by multiple Brahmins. It is highly beneficial for overcoming enemies, removing obstacles, and overall protection. Special prayers will be offered after the puja. This includes lighting Mangaldeep and arranging for Prasad delivery to you.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Flowers, Sindoor, Alta, Fragrant Oil</li><li>3) Peda & Fruits</li><li>4) Dhaga, Chudani</li><li>5) Karan (alcohol)</li><li>6) Yagya equipment and other items</li></ul>`,
-                        courier: `<strong>What you will receive at your home (via courier):</strong><ol><li>Image of Mother Tara</li><li>Dry *prasad* (offering)</li><li>*Churuni* (ceremonial scarf) used in worship</li><li>*Dhaga* (sacred thread) used in worship</li><li>*Pushpa-ashirbad* (blessings in the form of flowers)</li><li>*Sindoor* (vermilion) *tilak*</li><li>*Yagga* (sacrificial fire) *tilak*</li><li>Dry sweets (such as *peda*)</li><li>*Karana prasad* (ritual offering of alcohol)</li><li>And other items</li></ol>`    },
-                    puja3: {
-                        title: "Special Sheetal Bhog Nivedan Singer Anjali & Yagyahuti Puja",
-                        inclusions: `<p>On this auspicious occasion Sheetal Bhog will be offered to Maa Tara. The puja will be performed according to your name, gotra, and resolve. Mantras and Homa Yagya will be performed by multiple Brahmins. It is highly beneficial for overcoming enemies, removing obstacles, and overall protection. Special prayers will be offered after the puja. This includes lighting Mangaldeep and arranging for Prasad delivery to you.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Flowers & 108 Hibiscus flower garland, Sindoor, Alta, Fragrant Oil, Ashwagandha</li><li>3) Peda & Fruits</li><li>4) Dhaga, Chudani</li><li>5) Karan (alcohol)</li><li>6) Yagya equipment</li><li>7) Offering of Sheetal Bhog platter and other items</li></ul>`,
-                        courier: `<strong>What you will receive at your home (via courier):</strong><ol><li>Image of Ma Tara (large)</li><li>Dry *prasad* (offering)</li><li>*Churuni* (sacred cloth/scarf) used in *puja*</li><li>*Dhaga* (sacred thread) used in *puja*</li><li>*Pushpa Ashirbad* (blessed flowers)</li><li>*Sindoor* *tilak* (vermilion mark)</li><li>*Yagga* *tilak*</li><li>*Ashwagandha* *tilak*</li><li>Dry sweets (*peda*)</li><li>*Karana prasad* (ritual offering of alcohol)</li><li>Locket (pendant) of Ma Tara</li><li>And other items</li></ol>`    },
-                    puja4: {
-                        title: "Maha Amavasya Naam Sankalpa Puja",
-                        inclusions: `<p>During this auspicious moment dedicated to the Mother, a *Sankalpa* (solemn vow) will be performed using your name and *Gotra* (lineage), and the worship will be offered in your name. Mantras will be chanted by multiple Brahmins. This ritual is highly effective for vanquishing enemies, removing obstacles, and ensuring overall protection. A special prayer will be conducted after the worship.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Hibiscus flowers, vermilion (*sindoor*), *alta* (red dye), aromatic oil, and Ashwagandha</li><li>3) Peda & Fruits</li><li>4)*Karana* (ritual liquor) and other items</li></ul>`,
-                        courier: `<strong>What you will receive (WhatsApp):</strong><ol><li>images of Mother Tara</li><li>Photographs of the ritual and video of Mother Tara’s *Maha Amabasya*</li></ol>`   }
-                }
-            }
-        };
-
-        const RAZORPAY_KEY = "rzp_live_TXtyAadxkHV8X3"; 
-        const GOOGLE_SHEET_WEBAPP = "https://script.google.com/macros/s/AKfycby0kU6jqshwpoSr9Cl3esuP8KHybYREAS2fIm7TvowD6sk0YSnhA7wXOMEa09jypHweyQ/exec";
-        const pujaPrices = { puja1: 551, puja2: 751, puja3: 1111, puja4: 301 };
-
-        let visibleMembersCount = 1;
-
-        const langSelect = document.getElementById('langSelect');
-        const pujaSelect = document.getElementById('pujaSelect');
-        const pujaDetails = document.getElementById('pujaDetails');
-        const pujaTitleElem = document.getElementById('pujaTitle');
-        const pujaPriceElem = document.getElementById('pujaPrice');
-        const pujaInclusions = document.getElementById('pujaInclusions');
-        const pujaCourier = document.getElementById('pujaCourier');
-        const membersSection = document.getElementById('membersSection');
-        const membersContainer = document.getElementById('membersContainer');
-        const addMemberBtn = document.getElementById('addMemberBtn');
-        const addressSection = document.getElementById('addressSection');
-        const nameField = document.getElementById('nameField');
-        const contactField = document.getElementById('contactField');
-        const emailField = document.getElementById('emailField');
-        const villTownField = document.getElementById('villTownField');
-        const roadLaneField = document.getElementById('roadLaneField');
-        const landmarkField = document.getElementById('landmarkField');
-        const districtField = document.getElementById('districtField');
-        const stateSelect = document.getElementById('stateSelect');
-        const pinCodeField = document.getElementById('pinCodeField');
-        const whatsappField = document.getElementById('whatsappField');
-        const paymentArea = document.getElementById('paymentArea');
-        const payBtn = document.getElementById('payBtn');
-        const messageArea = document.getElementById('messageArea');
-
-        // Custom Popup Elements
-        const customAlertModal = document.getElementById('customAlertModal');
-        const customAlertHeader = document.getElementById('customAlertHeader');
-        const customAlertTitle = document.getElementById('customAlertTitle');
-        const customAlertText = document.getElementById('customAlertText');
-        const customAlertCancelBtn = document.getElementById('customAlertCancelBtn');
-        const customAlertOkBtn = document.getElementById('customAlertOkBtn');
-
-        let customPopupCallback = null;
-
-        // Custom Modal Alert Function
-        function showCustomAlert(message) {
-            const currentLang = langSelect.value;
-            customAlertTitle.textContent = translations[currentLang].alertTitle || "সতর্কবার্তা";
-            customAlertText.textContent = message;
-            customAlertHeader.className = "bg-red-600 p-4 flex items-center gap-2"; // Warning Red Header
-            customAlertOkBtn.textContent = translations[currentLang].okBtnText || "ঠিক আছে";
-            customAlertOkBtn.className = "px-5 py-2 bg-red-600 hover:bg-red-700 text-white rounded-md text-sm font-medium transition-colors";
-            customAlertCancelBtn.classList.add('hidden');
-            customAlertModal.classList.remove('hidden');
-            customPopupCallback = null;
-        }
-
-        // Custom Modal Confirm Function
-        function showCustomConfirm(message, callback) {
-            const currentLang = langSelect.value;
-            customAlertTitle.textContent = translations[currentLang].confirmTitle || "নিশ্চিত করুন";
-            customAlertText.textContent = message;
-            customAlertHeader.className = "bg-amber-600 p-4 flex items-center gap-2"; // Premium Amber Header
-            customAlertOkBtn.textContent = translations[currentLang].okBtnText || "ঠিক আছে";
-            customAlertOkBtn.className = "px-5 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded-md text-sm font-medium transition-colors";
-            customAlertCancelBtn.textContent = translations[currentLang].cancelBtnText || " ";
-            customAlertCancelBtn.classList.remove('hidden');
-            customAlertModal.classList.remove('hidden');
-            customPopupCallback = callback;
-        }
-
-        customAlertOkBtn.addEventListener('click', () => {
-            customAlertModal.classList.add('hidden');
-            if (customPopupCallback) {
-                customPopupCallback(true);
-            }
-        });
-
-        customAlertCancelBtn.addEventListener('click', () => {
-            customAlertModal.classList.add('hidden');
-            if (customPopupCallback) {
-                customPopupCallback(false);
-            }
-        });
-
-        function updateContent(lang) {
-            document.documentElement.lang = lang;
-            document.title = translations[lang].pageTitle;          
-            document.querySelectorAll('[data-lang-key]').forEach(element => {
-                const key = element.getAttribute('data-lang-key');
-                if (translations[lang][key]) {
-                    element.textContent = translations[lang][key];
-                }  });
-            document.querySelectorAll('[data-lang-placeholder-key]').forEach(element => {
-                const key = element.getAttribute('data-lang-placeholder-key');
-                if (translations[lang][key]) {
-                    element.placeholder = translations[lang][key];    }   });
-            document.querySelectorAll('#pujaSelect option').forEach(option => {
-                const value = option.value;
-                const langKey = option.getAttribute('data-lang-key');
-                if (value === "") {
-                    option.textContent = translations[lang].selectPujaPlaceholder;
-                } else if (translations[lang][langKey]) {
-                    option.textContent = translations[lang][langKey];    }    });
-            
-            const firstStateOption = stateSelect.options[0];
-            if (firstStateOption) {
-                firstStateOption.textContent = translations[lang].selectStatePlaceholder;
-				    const whatsappEl = document.getElementById('whatsapp-confirm-text');
-					if (whatsappEl && translations[lang].whatsapp_confirmation) {
-					whatsappEl.innerHTML = translations[lang].whatsapp_confirmation; }
-            }
-
-            const currentPuja = pujaSelect.value;
-            if (currentPuja) {
-                const pujaDetailsTranslated = translations[lang].pujaDetailsContent[currentPuja];
-                if (pujaDetailsTranslated) {
-                    pujaTitleElem.innerHTML = pujaDetailsTranslated.title;
-                    pujaPriceElem.innerHTML = `${translations[lang].pujaPriceText} ₹${pujaPrices[currentPuja]}`;
-                    pujaInclusions.innerHTML = pujaDetailsTranslated.inclusions;
-                    pujaCourier.innerHTML = pujaDetailsTranslated.courier;    }
-            } else {
-                pujaDetails.classList.add('hidden');
-                membersSection.classList.add('hidden');
-                addressSection.classList.add('hidden');
-                paymentArea.classList.add('hidden');    }
-            
-            for (let i = 1; i <= 5; i++) {
-                const nameInput = document.getElementById(`member_name_${i}`);
-                const gotraInput = document.getElementById(`member_gotra_${i}`);
-                if (nameInput) nameInput.placeholder = translations[lang].nameInputPlaceholder;
-                if (gotraInput) gotraInput.placeholder = translations[lang].gotraInputPlaceholder;      }
-            
-            document.querySelectorAll('[data-is-mandatory="true"]').forEach(label => {
-                if (!label.querySelector('.text-red-500')) {
-                    label.innerHTML += ' <span class="text-red-500">*</span>';
-                }    });   
-        }
-
-        langSelect.addEventListener('change', (e) => {
-            updateContent(e.target.value);
-            localStorage.setItem('lang', e.target.value);
-            const event = new Event('change');
-            pujaSelect.dispatchEvent(event);    });
-
-        function createAllMemberRowsData() {
-            membersContainer.innerHTML = '';
-            const currentLang = langSelect.value;
-            for (let i = 1; i <= 5; i++) {
-                const rowDiv = document.createElement('div');
-                rowDiv.id = `member_row_${i}`;
-                
-                if (i > visibleMembersCount) {
-                    rowDiv.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3 hidden';
-                } else {
-                    rowDiv.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3';
-                }
-                
-                rowDiv.innerHTML = `
-                    <input type="text" id="member_name_${i}" class="w-full border rounded-md p-3 input-focus" placeholder="${translations[currentLang].nameInputPlaceholder}">
-                    <input type="text" id="member_gotra_${i}" class="w-full border rounded-md p-3 input-focus" placeholder="${translations[currentLang].gotraInputPlaceholder}">
-                `;
-                membersContainer.appendChild(rowDiv); 
-            }
-            manageAddButtonVisibility();
-        }
-
-        function manageAddButtonVisibility() {
-            if (visibleMembersCount >= 5) {
-                addMemberBtn.classList.add('hidden');
-            } else {
-                addMemberBtn.classList.remove('hidden');
-            }
-        }
-
-        addMemberBtn.addEventListener('click', () => {
-            if (visibleMembersCount < 5) {
-                visibleMembersCount++;
-                const nextRow = document.getElementById(`member_row_${visibleMembersCount}`);
-                if (nextRow) {
-                    nextRow.classList.remove('hidden');
-                }
-                manageAddButtonVisibility();
-            }
-        });
-
-        [contactField, whatsappField].forEach(field => {
-            field.addEventListener('input', (e) => {
-                e.target.value = e.target.value.replace(/[^0-9]/g, '');
-            });
-        });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('lang') || 'bn';
-            langSelect.value = savedLang;
-            createAllMemberRowsData();
-            updateContent(savedLang);   });
-
-        pujaSelect.addEventListener('change', (e) => {
-            const val = e.target.value;
-            const currentLang = langSelect.value;
-            clearMessage();
-            if (!val) {
-                pujaDetails.classList.add('hidden');
-                membersSection.classList.add('hidden');
-                addressSection.classList.add('hidden');
-                paymentArea.classList.add('hidden');
-                return;   }
-            const pujaDetailsTranslated = translations[currentLang].pujaDetailsContent[val];
-            const price = pujaPrices[val];
-            if (pujaDetailsTranslated) {
-                pujaTitleElem.innerHTML = pujaDetailsTranslated.title;
-                pujaPriceElem.innerHTML = `${translations[currentLang].pujaPriceText} ₹${price}`;
-                pujaInclusions.innerHTML = pujaDetailsTranslated.inclusions;
-                pujaCourier.innerHTML = pujaDetailsTranslated.courier;  }
-            
-            visibleMembersCount = 1;
-            createAllMemberRowsData();
-            updateContent(currentLang);
-
-            pujaDetails.classList.remove('hidden');
-            membersSection.classList.remove('hidden');
-            addressSection.classList.remove('hidden');
-            paymentArea.classList.remove('hidden');
-            pujaDetails.scrollIntoView({ behavior: 'smooth', block: 'center' });     });
-
-        function collectFormData() {
-            const selectedKey = pujaSelect.value;
-            if (!selectedKey) return {};
-            const pujaPriceValue = pujaPrices[selectedKey];
-            const members = [];
-            
-            for (let i = 1; i <= visibleMembersCount; i++) {
-                const name = document.getElementById(`member_name_${i}`).value.trim();
-                const gotra = document.getElementById(`member_gotra_${i}`).value.trim();
-                if (name || gotra) {
-                    members.push({ name: name || "-", gotra: gotra || "-" });    
-                }    
-            }
-            const name = nameField.value.trim();
-            const contact = contactField.value.trim();
-            const email = emailField.value.trim();
-            const villTown = villTownField.value.trim();
-            const roadLane = roadLaneField.value.trim();
-            const landmark = landmarkField.value.trim();
-            const district = districtField.value.trim();
-            const state = stateSelect.value;
-            const pinCode = pinCodeField.value.trim();
-            const whatsapp = whatsappField.value.trim();          
-            const pujaTitleBengali = translations['bn'].pujaDetailsContent[selectedKey].title;
-            const address = `নাম: ${name}, ফোন: +91${contact}, ইমেইল: ${email || "N/A"}, ঠিকানা: ${roadLane ? roadLane + ", " : ""}${villTown}, ল্যান্ডমার্ক: ${landmark}, জেলা: ${district}, রাজ্য: ${state}, পিন: ${pinCode}`;
-            return { pujaKey: selectedKey, pujaTitle: pujaTitleBengali, amountINR: pujaPriceValue, members, whatsapp, address, name, contact, email, villTown, roadLane, landmark, district, state, pinCode };    }
-
-        function showMessage(text, type = 'info') {
-            const colors = { info: 'bg-blue-50 border-blue-200 text-blue-800', success: 'bg-green-50 border-green-200 text-green-800', error: 'bg-red-50 border-red-200 text-red-800' };
-            messageArea.innerHTML = `<div class="p-4 rounded-md border ${colors[type]}"><div class="text-sm">${text}</div></div>`;
-            messageArea.scrollIntoView({ behavior: 'smooth' });    }
-
-        function clearMessage() { messageArea.innerHTML = ''; }
-        function isValidIndianMobile(number) { return /^[6-9]\d{9}$/.test(number); }
-        function isValidPinCode(pin) { return /^[0-9]{6}$/.test(pin); }
-
-        async function postToGoogleSheet(payload) {
-            try {
-                const formData = new FormData();
-                for (const key in payload) {
-                    if (typeof payload[key] === 'object' && payload[key] !== null) {
-                        formData.append(key, JSON.stringify(payload[key]));
-                    } else {
-                        formData.append(key, payload[key]);    }   }
-                await fetch(GOOGLE_SHEET_WEBAPP, { method: 'POST', body: formData, mode: 'no-cors' });
-                return true;
-            } catch (err) {
-                console.error('Google Sheet POST error:', err);
-                return false;    }    }
-
-        async function openRazorpayCheckout(formData) {
-            const currentLang = langSelect.value;
-            const amountPaise = formData.amountINR * 100;
-            const options = {
-                key: RAZORPAY_KEY,
-                amount: amountPaise,
-                currency: "INR",
-                name: translations[currentLang].headerTitle + " - " + translations[currentLang].headerSubtitle,
-                description: translations[currentLang].pujaDetailsContent[formData.pujaKey].title,
-                prefill: { name: formData.name, email: formData.email || "", contact: formData.whatsapp ? "+91" + formData.whatsapp : "" },
-                notes: { puja: formData.pujaTitle, name: formData.name, contact: "+91" + formData.contact, email: formData.email || "N/A", address: formData.address, whatsapp: "+91" + formData.whatsapp },
-                theme: { color: "#c2410c" },
-                handler: async function (response) {
-                    showMessage(translations[currentLang].successMsg, "success");
-                    const payload = { status: "success", puja: formData.pujaTitle, amount: formData.amountINR, payment_id: response.razorpay_payment_id || "", razorpay_signature: response.razorpay_signature || "", members: JSON.stringify(formData.members), name: formData.name, contact: "+91" + formData.contact, email: formData.email || "N/A", address: formData.address, whatsapp: "+91" + formData.whatsapp, timestamp: new Date().toISOString() };
-                    await postToGoogleSheet(payload); },
-                   
-                modal: {
-                    ondismiss: async function () {
-                        showCustomAlert(translations[currentLang].paymentFailedMsg);
-                        const payload = { status: "failed", puja: formData.pujaTitle, amount: formData.amountINR, payment_id: "", razorpay_error: "user_dismissed_or_failed", members: JSON.stringify(formData.members), name: formData.name, contact: "+91" + formData.contact, email: formData.email || "N/A", address: formData.address, whatsapp: "+91" + formData.whatsapp, timestamp: new Date().toISOString() };
-                        await postToGoogleSheet(payload);        }       }       };
-            const rzp = new Razorpay(options);
-            rzp.open();        }
-
-        payBtn.addEventListener('click', async () => {
-            const currentLang = langSelect.value;
-            clearMessage();
-            const formData = collectFormData();
-            
-            // Replaced alert() with showCustomAlert()
-            if (!formData.pujaKey) { showCustomAlert(translations[currentLang].validationPujaSelect); return; }
-            if (!formData.members || formData.members.length === 0) { showCustomAlert(translations[currentLang].validationMinMembers); return; }
-            if (!formData.name) { showCustomAlert(translations[currentLang].validationFullName); return; }
-            
-            // Validate Phone Number
-                
-                                         
-            // Validate WhatsApp Number
-            const whatsappNo = formData.whatsapp;
-            if (!whatsappNo) {
-                showCustomAlert(translations[currentLang].whatsappError);
-                return;
-            } else if (!isValidIndianMobile(whatsappNo)) {
-                showCustomAlert(translations[currentLang].whatsappError);
-                return;
-            }
-
-            const confirmMsg = translations[currentLang].confirmMsg(
-                translations[currentLang].pujaDetailsContent[formData.pujaKey].title,
-                formData.amountINR           );
-            
-            // Replaced confirm() with a custom workflow
-            showCustomConfirm(confirmMsg, async (isConfirmed) => {
-                if (!isConfirmed) return;
-
-                try {
-                    await postToGoogleSheet({
-                        status: "initiated",
-                        puja: translations['bn'].pujaDetailsContent[formData.pujaKey].title,
-                        amount: formData.amountINR,
-                        payment_id: "",
-                        members: JSON.stringify(formData.members),
-                        name: formData.name,
-                        contact: "+91" + formData.contact,
-                        email: formData.email || "N/A",
-                        address: formData.address,
-                        whatsapp: "+91" + formData.whatsapp,
-                        timestamp: new Date().toISOString()               });
-                } catch (e) {
-                    console.error("Initial save to Google Sheet failed", e);           }
-
-                showMessage(translations[currentLang].paymentPopupLoading, "info");
-                try {
-                    await openRazorpayCheckout(formData);
-                } catch (err) {
-                    console.error('Razorpay error:', err);
-                    showCustomAlert(translations[currentLang].unknownError);
-                    const payload = { status: "failed", puja: formData.pujaTitle, amount: formData.amountINR, payment_id: "", razorpay_error: err && err.message ? err.message : "unknown_error", members: JSON.stringify(formData.members), name: formData.name, contact: "+91" + formData.contact, email: formData.email || "N/A", address: formData.address, whatsapp: "+91" + formData.whatsapp, timestamp: new Date().toISOString() };
-                    await postToGoogleSheet(payload);           }
-            });
-        });
-
-        const policyData = {
-            terms: `
-                <h3>Terms & Conditions</h3>
-                <p>Welcome to Tara Seva.</p>
-                <p>Tara Seva provides online booking services for religious rituals, pujas, offerings, and related spiritual services conducted at Tarapith, West Bengal, India.</p>
-                <p>By using this website and making payment, you agree to these Terms & Conditions.</p>
-                <p>You are responsible for providing correct personal information, gotra details, contact number and delivery address.</p>
-                <p>Tara Seva reserves the right to refuse or cancel bookings due to incorrect information, fraud, technical issues or circumstances beyond reasonable control.</p>
-                <p>Puja schedules may vary due to temple requirements, festivals, weather conditions or religious considerations.</p>
-                <p>Any disputes shall be subject to the jurisdiction of West Bengal, India.</p>          `,
-            privacy: `
-                <h3>Privacy Policy</h3>
-                <p>Tara Seva respects your privacy.</p>
-                <p>We collect your name, address, phone number, WhatsApp number and puja booking information solely for providing religious services and delivering prasad.</p>
-                <p>Your information is never sold or rented to third parties.</p>
-                <p>Information may be shared only with payment processors, courier partners or authorities when legally required.</p>
-                <p>Payments are securely processed through Razorpay. We do not store card or banking information.</p>
-                <p>For privacy-related concerns contact us at +91 7001531377.</p>          `,
-            refund: `
-                <h3>Refund & Cancellation Policy</h3>
-                <p>Tara Seva provides customized religious services performed specifically on behalf of devotees.</p>
-                <p>Once a puja, ritual, sankalp or offering has been completed, cancellation or refund is not applicable.</p>
-                <p>Prasad and Ashirbad items are devotional and perishable in nature. Therefore cancellation is not possible after processing or dispatch.</p>
-                <p>Refunds are not available due to change of mind or personal reasons.</p>
-                <p>However, if payment is deducted multiple times, or payment succeeds but booking is not received because of a technical issue, the amount will be refunded after verification.</p>
-                <p>Approved refunds will be credited to the original payment method within 5-7 working days.</p>          `,
-            shipping: `
-                <h3>Shipping & Delivery Policy</h3>
-                <p>Tara Seva delivers Prasad and Ashirbad boxes across India.</p>
-                <p>After completion of the puja, packages are normally dispatched within 2-3 business days.</p>
-                <p>Delivery is carried out through courier partners.</p>
-                <p>Most deliveries are completed within 5-7 working days after dispatch depending on destination and courier service availability.</p>
-                <p>Delivery delays may occur during festivals, public holidays, weather disruptions or unforeseen circumstances.</p>
-                <p>Please provide a complete and accurate shipping address and contact number.</p>       `   };
-
-        function openPolicy(type){
-            document.getElementById("policyTitle").innerText={
-                terms:"Terms & Conditions",
-                privacy:"Privacy Policy",
-                refund:"Refund & Cancellation Policy",
-                shipping:"Shipping & Delivery Policy"
-            }[type];
-            document.getElementById("policyContent").innerHTML=policyData[type];
-            document.getElementById("policyModal").classList.remove("hidden");       
-        }
-        function closePolicy(){
-            document.getElementById("policyModal").classList.add("hidden");       
-        }
-        document.addEventListener("click",function(e){
-            if(e.target.id==="policyModal"){
-                closePolicy();      
-            }       
-        }); 
-    </script>
-	
-			<!-- Floating WhatsApp Button - Original Logo -->
-		<style>
-		.whatsapp-float{
-		  position:fixed;
-		  bottom:20px;
-		  right:20px;
-		  width:60px;
-		  height:60px;
-		  background:#25D366;
-		  border-radius:50%;
-		  display:flex;
-		  align-items:center;
-		  justify-content:center;
-		  box-shadow:0 4px 14px rgba(0,0,0,0.3);
-		  z-index:9999;
-		}
-		.whatsapp-float img{
-		  width:36px;
-		  height:36px;
-		}
-		.whatsapp-float:hover{
-		  transform:scale(1.08);
-		}
-		</style>
-
-		<a href="https://wa.me/917001531377?text=Namaste%2C%20Ami%20Tara%20Seva%20te%20Puja%20book%20korte%20chai" class="whatsapp-float" target="_blank">
-		  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
-		</a>
-			
-	
+const pujaPrices = { puja1: 651,  puja2: 1111, puja3: 301 };  
+const pujaDetailsContent = {
+  puja1: { title: "Special Anjali & Yagyahuti Puja", inclusions: `<p>Special puja of Maa Tara. In this puja, the rituals will be performed according to your name, gotra, and resolve. This will be offered for the happiness and prosperity of you and your family. Mantras and Homa Yagya will be performed by multiple Brahmins. It is highly beneficial for overcoming enemies, removing obstacles, and overall protection. Special prayers will be offered after the puja. This includes lighting Mangaldeep and arranging for Prasad delivery to you.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Flowers, Sindoor, Alta, Fragrant Oil</li><li>3) Peda & Fruits</li><li>4) Dhaga, Chudani</li><li>5) Karan (alcohol)</li><li>6) Yagya equipment and other items</li></ul>`, courier: `<strong>What you will receive at your home (via courier):</strong><ol><li>Dry Prasad</li><li>Puja Churni (sacred cloth)</li><li>Puja Thread </li><li>Pushpa Ashirvad </li><li>Sindoor Tilak</li><li>Yagga Tilak</li><li>Dana sweets or Peda</li><li>And other items</li></ol>` },
+  puja2: { title: "Special Singer Anjali & Yagyahuti Puja", inclusions: `<p>Special puja of Maa Tara. In this puja, the rituals will be performed according to your name, gotra, and resolve. This will be offered for the happiness and prosperity of you and your family. Mantras and Homa Yagya will be performed by multiple Brahmins. It is highly beneficial for overcoming enemies, removing obstacles, and overall protection. Special prayers will be offered after the puja. This includes lighting Mangaldeep and arranging for Prasad delivery to you.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Flowers, Sindoor, Alta, Fragrant Oil</li><li>3) Peda & Fruits</li><li>4) Dhaga, Chudani</li><li>5) Karan (alcohol)</li><li>6) Yagya equipment and other items</li></ul>`, courier: `<strong>What you will receive at your home (via courier):</strong><ol><li>Image of Mother Tara</li><li>Dry *prasad* (offering)</li><li>*Churuni* (ceremonial scarf) used in worship</li><li>*Dhaga* (sacred thread) used in worship</li><li>*Pushpa-ashirbad* (blessings in the form of flowers)</li><li>*Sindoor* (vermilion) *tilak*</li><li>*Yagga* (sacrificial fire) *tilak*</li><li>Dry sweets (such as *peda*)</li><li>*Karana prasad* (ritual offering of alcohol)</li><li>And other items</li></ol>` },
+  puja3: { title: "Special Sheetal Bhog Nivedan Singer Anjali & Yagyahuti Puja", inclusions: `<p>On this auspicious occasion Sheetal Bhog will be offered to Maa Tara. The puja will be performed according to your name, gotra, and resolve. Mantras and Homa Yagya will be performed by multiple Brahmins. It is highly beneficial for overcoming enemies, removing obstacles, and overall protection. Special prayers will be offered after the puja. This includes lighting Mangaldeep and arranging for Prasad delivery to you.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Flowers & 108 Hibiscus flower garland, Sindoor, Alta, Fragrant Oil, Ashwagandha</li><li>3) Peda & Fruits</li><li>4) Dhaga, Chudani</li><li>5) Karan (alcohol)</li><li>6) Yagya equipment</li><li>7) Offering of Sheetal Bhog platter and other items</li></ul>`, courier: `<strong>What you will receive at your home (via courier):</strong><ol><li>Image of Ma Tara (large)</li><li>Dry *prasad* (offering)</li><li>*Churuni* (sacred cloth/scarf) used in *puja*</li><li>*Dhaga* (sacred thread) used in *puja*</li><li>*Pushpa Ashirbad* (blessed flowers)</li><li>*Sindoor* *tilak* (vermilion mark)</li><li>*Yagga* *tilak*</li><li>*Ashwagandha* *tilak*</li><li>Dry sweets (*peda*)</li><li>*Karana prasad* (ritual offering of alcohol)</li><li>Locket (pendant) of Ma Tara</li><li>And other items</li></ol>` },
+  puja4: { title: "Maha Amavasya Naam Sankalpa Puja", inclusions: `<p>During this auspicious moment dedicated to the Mother, a *Sankalpa* (solemn vow) will be performed using your name and *Gotra* (lineage), and the worship will be offered in your name. Mantras will be chanted by multiple Brahmins. This ritual is highly effective for vanquishing enemies, removing obstacles, and ensuring overall protection. A special prayer will be conducted after the worship.</p><strong>Puja Materials:</strong><ul><li>1) Your Name & Gotra</li><li>2) Hibiscus flowers, vermilion (*sindoor*), *alta* (red dye), aromatic oil, and Ashwagandha</li><li>3) Peda & Fruits</li><li>4)*Karana* (ritual liquor) and other items</li></ul>`, courier: `<strong>What you will receive (WhatsApp):</strong><ol><li>images of Mother Tara</li><li>Photographs of the ritual and video of Mother Tara’s *Maha Amabasya*</li></ol>` }
+};
+let visibleMembersCount = 1;
+let selectedPuja = "";
+const pujaDetails = document.getElementById('pujaDetails');
+const pujaTitleElem = document.getElementById('pujaTitle');
+const pujaPriceElem = document.getElementById('pujaPrice');
+const pujaInclusions = document.getElementById('pujaInclusions');
+const pujaCourier = document.getElementById('pujaCourier');
+const membersSection = document.getElementById('membersSection');
+const membersContainer = document.getElementById('membersContainer');
+const addMemberBtn = document.getElementById('addMemberBtn');
+const contactSection = document.getElementById('contactSection');
+const nameField = document.getElementById('nameField');
+const contactField = document.getElementById('contactField');
+const emailField = document.getElementById('emailField');
+const villTownField = document.getElementById('villTownField');
+const roadLaneField = document.getElementById('roadLaneField');
+const landmarkField = document.getElementById('landmarkField');
+const districtField = document.getElementById('districtField');
+const stateSelect = document.getElementById('stateSelect');
+const pinCodeField = document.getElementById('pinCodeField');
+const whatsappField = document.getElementById('whatsappField');
+const payBtn = document.getElementById('payBtn');
+const nextBtn = document.getElementById('nextBtn');
+const backBtn = document.getElementById('backBtn');
+const messageArea = document.getElementById('messageArea');
+const step1Wrapper = document.getElementById('step1Wrapper');
+const step2Wrapper = document.getElementById('step2Wrapper');
+const nextHint = document.getElementById('nextHint');
+const customAlertModal = document.getElementById('customAlertModal');
+const customAlertHeader = document.getElementById('customAlertHeader');
+const customAlertTitle = document.getElementById('customAlertTitle');
+const customAlertText = document.getElementById('customAlertText');
+const customAlertCancelBtn = document.getElementById('customAlertCancelBtn');
+const customAlertOkBtn = document.getElementById('customAlertOkBtn');
+let customPopupCallback = null;
+function showCustomAlert(message){ customAlertTitle.textContent="Attention"; customAlertText.textContent=message; customAlertHeader.className="bg-red-600 p-4 flex items-center gap-2"; customAlertOkBtn.textContent="OK"; customAlertOkBtn.className="px-5 py-2 bg-red-600 hover:bg-red-700 text-white rounded-md text-sm font-medium transition-colors"; customAlertCancelBtn.classList.add('hidden'); customAlertModal.classList.remove('hidden'); customPopupCallback=null; }
+function showCustomConfirm(message, callback){ customAlertTitle.textContent="Confirm"; customAlertText.textContent=message; customAlertHeader.className="bg-amber-600 p-4 flex items-center gap-2"; customAlertOkBtn.textContent="OK"; customAlertOkBtn.className="px-5 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded-md text-sm font-medium transition-colors"; customAlertCancelBtn.textContent="Cancel"; customAlertCancelBtn.classList.remove('hidden'); customAlertModal.classList.remove('hidden'); customPopupCallback=callback; }
+customAlertOkBtn.addEventListener('click', ()=>{ customAlertModal.classList.add('hidden'); if(customPopupCallback) customPopupCallback(true); });
+customAlertCancelBtn.addEventListener('click', ()=>{ customAlertModal.classList.add('hidden'); if(customPopupCallback) customPopupCallback(false); });
+function createAllMemberRowsData(){ membersContainer.innerHTML=''; for(let i=1;i<=5;i++){ const rowDiv=document.createElement('div'); rowDiv.id=`member_row_${i}`; rowDiv.className=i>visibleMembersCount?'grid grid-cols-1 sm:grid-cols-2 gap-3 hidden':'grid grid-cols-1 sm:grid-cols-2 gap-3'; rowDiv.innerHTML=`<input type="text" id="member_name_${i}" class="w-full border rounded-md p-3 input-focus" placeholder="Enter Full Name"><input type="text" id="member_gotra_${i}" class="w-full border rounded-md p-3 input-focus" placeholder="Enter Gotra (Leave blank if none)">`; membersContainer.appendChild(rowDiv); } manageAddButtonVisibility(); }
+function manageAddButtonVisibility(){ if(visibleMembersCount>=5) addMemberBtn.classList.add('hidden'); else addMemberBtn.classList.remove('hidden'); }
+addMemberBtn.addEventListener('click', ()=>{ if(visibleMembersCount<5){ visibleMembersCount++; const nextRow=document.getElementById(`member_row_${visibleMembersCount}`); if(nextRow) nextRow.classList.remove('hidden'); manageAddButtonVisibility(); } });
+[contactField, whatsappField].forEach(field=>{ field.addEventListener('input', e=>{ e.target.value=e.target.value.replace(/[^0-9]/g,''); }); });
+const FAKE = ["1234567890","0123456789","9876543210","0987654321","1231231234","1122334455","1212121212","9999999999","8888888888","7777777777","6666666666","0000000000","1111111111","1010101010"];
+function isGenuine(num){ if(!/^[6-9]\d{9}$/.test(num)) return false; if(FAKE.includes(num)) return false; if(/^(\d)\1{9}$/.test(num)) return false; return true; }
+let isWhatsAppValid=false;
+function validateWhatsApp(){ const phone=whatsappField.value.trim(); const err=document.getElementById('whatsappErrorMsg'); const tick=document.getElementById('whatsappTick'); if(phone.length===0){ err.classList.remove('show'); tick.classList.remove('show'); whatsappField.classList.remove('input-error'); isWhatsAppValid=false; return false; } if(phone.length!==10 || !isGenuine(phone)){ err.classList.add('show'); tick.classList.remove('show'); whatsappField.classList.add('input-error'); isWhatsAppValid=false; return false; } err.classList.remove('show'); tick.classList.add('show'); whatsappField.classList.remove('input-error'); isWhatsAppValid=true; debounceTrack('WHATSAPP ENTERED', {}, 800); return true; }
+whatsappField.addEventListener('input', validateWhatsApp);
+whatsappField.addEventListener('blur', validateWhatsApp);
+document.addEventListener('DOMContentLoaded', ()=>{ createAllMemberRowsData(); trackStep('VISITED', {}); 
+  // Auto-save on blur / change - same row update
+  if(nameField) nameField.addEventListener('blur', ()=>{ if(nameField.value.trim()) debounceTrack('NAME ENTERED', {}, 500); });
+  if(membersContainer){
+    membersContainer.addEventListener('blur', (e)=>{ if(e.target && e.target.value.trim()) debounceTrack('GOTRA / NAME ENTERED', {}, 800); }, true);
+    membersContainer.addEventListener('change', (e)=>{ if(e.target && e.target.value.trim()) debounceTrack('GOTRA / NAME ENTERED', {}, 500); }, true);
+  }
+  [contactField, emailField, villTownField, roadLaneField, landmarkField, districtField, stateSelect, pinCodeField].forEach(f=>{
+    if(!f) return;
+    f.addEventListener('blur', ()=>{ debounceTrack('ADDRESS ENTERED', {}, 600); });
+    f.addEventListener('change', ()=>{ debounceTrack('ADDRESS ENTERED', {}, 600); });
+  });
+});
+function selectPuja(key){
+  selectedPuja=key;
+  document.querySelectorAll('.puja-card').forEach(c=>{ if(c.dataset.puja===key){ c.classList.add('selected'); c.querySelector('.select-btn').textContent='✓ SELECTED'; } else { c.classList.remove('selected'); c.querySelector('.select-btn').textContent='SELECT THIS PUJA'; } });
+  const d=pujaDetailsContent[key]; const price=pujaPrices[key];
+  pujaTitleElem.innerHTML=d.title; pujaPriceElem.innerHTML=`Price: ₹${price}`; pujaInclusions.innerHTML=d.inclusions; pujaCourier.innerHTML=d.courier;
+  pujaDetails.classList.remove('hidden'); contactSection.classList.remove('hidden'); membersSection.classList.remove('hidden'); document.getElementById('step1Actions').classList.remove('hidden');
+  if(key==='puja4'){ nextHint.textContent="This Puja has no delivery - after Next, direct payment will open."; } else { nextHint.textContent="After Next, you will enter full address for Prasad delivery."; }
+  try{ fbq('track','InitiateCheckout',{value:price,currency:'INR',content_name:d.title}); }catch(e){}
+  trackStep('PUJA SELECTED', {puja:d.title, amount:price});
+  setTimeout(()=>{ pujaDetails.scrollIntoView({behavior:'smooth',block:'center'}); },150);
+}
+document.querySelectorAll('.puja-card').forEach(card=>{ card.addEventListener('click', ()=>{ selectPuja(card.dataset.puja); }); });
+function collectFormData(){
+  if(!selectedPuja) return {};
+  const price=pujaPrices[selectedPuja]; const members=[];
+  for(let i=1;i<=visibleMembersCount;i++){ const n=document.getElementById(`member_name_${i}`).value.trim(); const g=document.getElementById(`member_gotra_${i}`).value.trim(); if(n||g) members.push({name:n||"-",gotra:g||"-"}); }
+  const name=nameField.value.trim(); const contact=contactField.value.trim(); const email=emailField.value.trim(); const villTown=villTownField.value.trim(); const roadLane=roadLaneField.value.trim(); const landmark=landmarkField.value.trim(); const district=districtField.value.trim(); const state=stateSelect.value; const pinCode=pinCodeField.value.trim(); const whatsapp=whatsappField.value.trim();
+  const pujaTitle=pujaDetailsContent[selectedPuja].title;
+  let address="";
+  if(selectedPuja==='puja4'){ address=`Name: ${name}, WhatsApp: +91${whatsapp}`; } else { address=`Name: ${name}, Phone: +91${contact}, Email: ${email||"N/A"}, Address: ${roadLane?roadLane+", ":""}${villTown}, Landmark: ${landmark}, District: ${district}, State: ${state}, Pin: ${pinCode}`; }
+  return { pujaKey:selectedPuja, pujaTitle, amountINR:price, members, whatsapp, address, name, contact, email, villTown, roadLane, landmark, district, state, pinCode };
+}
+function showMessage(text,type='info'){ const colors={info:'bg-blue-50 border-blue-200 text-blue-800',success:'bg-green-50 border-green-200 text-green-800',error:'bg-red-50 border-red-200 text-red-800'}; messageArea.innerHTML=`<div class="p-4 rounded-md border ${colors[type]}"><div class="text-sm">${text}</div></div>`; messageArea.scrollIntoView({behavior:'smooth'}); }
+function clearMessage(){ messageArea.innerHTML=''; }
+async function postToGoogleSheet(payload){ try{ if(!payload.session_id) payload.session_id=SESSION_ID; if(!payload.utm) payload.utm=UTM_STR; if(!payload.last_update) payload.last_update=new Date().toISOString(); const fd=new FormData(); for(const k in payload){ if(typeof payload[k]==='object'&&payload[k]!==null) fd.append(k,JSON.stringify(payload[k])); else fd.append(k,payload[k]); } await fetch(GOOGLE_SHEET_WEBAPP,{method:'POST',body:fd,mode:'no-cors'}); return true; }catch(e){ console.error(e); return false; } }
+async function openRazorpayCheckout(fd){
+  const amountPaise=fd.amountINR*100;
+  const options={key:RAZORPAY_KEY,amount:amountPaise,currency:"INR",name:"Tara Seva - Bringing Maa Tara's blessings to your doorstep.",description:pujaDetailsContent[fd.pujaKey].title,prefill:{name:fd.name,email:fd.email||"",contact:fd.whatsapp?"+91"+fd.whatsapp:""},notes:{puja:fd.pujaTitle,name:fd.name,contact:"+91"+fd.contact,email:fd.email||"N/A",address:fd.address,whatsapp:"+91"+fd.whatsapp},theme:{color:"#c2410c"},handler:async function(resp){ try{ fbq('track','Purchase',{value:fd.amountINR,currency:'INR',content_name:fd.pujaTitle}); }catch(e){} showMessage("Your Puja has been successfully submitted. We will contact you soon and after the puja is completed, your Prasad and Aashirwad box will be couriered to your provided address.","success"); const payload={status:"success",puja:fd.pujaTitle,amount:fd.amountINR,payment_id:resp.razorpay_payment_id||"",razorpay_signature:resp.razorpay_signature||"",members:JSON.stringify(fd.members),name:fd.name,contact:"+91"+fd.contact,email:fd.email||"N/A",address:fd.address,whatsapp:"+91"+fd.whatsapp,timestamp:new Date().toISOString()}; await postToGoogleSheet(payload); },modal:{ondismiss:async function(){ showCustomAlert("Payment cancelled or failed. Please try again."); const payload={status:"failed",puja:fd.pujaTitle,amount:fd.amountINR,payment_id:"",razorpay_error:"user_dismissed_or_failed",members:JSON.stringify(fd.members),name:fd.name,contact:"+91"+fd.contact,email:fd.email||"N/A",address:fd.address,whatsapp:"+91"+fd.whatsapp,timestamp:new Date().toISOString()}; await postToGoogleSheet(payload); }}};
+  const rzp=new Razorpay(options); rzp.open();
+}
+function showStep1(){ step1Wrapper.classList.remove('hidden'); step2Wrapper.classList.add('hidden'); window.scrollTo({top:0,behavior:'smooth'}); }
+function showStep2(){ step1Wrapper.classList.add('hidden'); step2Wrapper.classList.remove('hidden'); window.scrollTo({top:0,behavior:'smooth'}); }
+nextBtn.addEventListener('click', async ()=>{
+  clearMessage(); const fd=collectFormData();
+  if(!fd.pujaKey){ showCustomAlert("Please select a puja."); return; }
+  if(!fd.members||fd.members.length===0){ showCustomAlert("Please enter at least one name and gotra."); return; }
+  if(!fd.name){ showCustomAlert("Please provide your full name."); return; }
+  if(!fd.whatsapp || !isGenuine(fd.whatsapp)){ showCustomAlert("Please enter a valid 10-digit WhatsApp number."); return; }
+  if(fd.pujaKey==='puja4'){
+    const confirmMsg=`You are about to make a payment of ₹${fd.amountINR} for '${pujaDetailsContent[fd.pujaKey].title}' Puja.`;
+    showCustomConfirm(confirmMsg, async(ok)=>{ if(!ok) return; try{ await postToGoogleSheet({status:"initiated",puja:fd.pujaTitle,amount:fd.amountINR,payment_id:"",members:JSON.stringify(fd.members),name:fd.name,contact:"+91"+fd.contact,email:fd.email||"N/A",address:fd.address,whatsapp:"+91"+fd.whatsapp,timestamp:new Date().toISOString()}); }catch(e){} showMessage("Razorpay payment pop-up is loading... Please do not close the pop-up.","info"); try{ await openRazorpayCheckout(fd); }catch(err){ showCustomAlert("Payment failed due to an error. Please try again later."); } });
+  } else { trackStep('NEXT - ADDRESS STEP', {}); showStep2(); }
+});
+backBtn.addEventListener('click', ()=>{ showStep1(); });
+payBtn.addEventListener('click', async ()=>{
+  clearMessage(); const fd=collectFormData();
+  if(!fd.pujaKey){ showCustomAlert("Please select a puja."); return; }
+  if(!fd.members||fd.members.length===0){ showCustomAlert("Please enter at least one name and gotra."); return; }
+  if(!fd.name){ showCustomAlert("Please provide your full name."); return; }
+  if(!fd.whatsapp || !isGenuine(fd.whatsapp)){ showCustomAlert("Please enter a valid 10-digit WhatsApp number."); return; }
+  const confirmMsg=`You are about to make a payment of ₹${fd.amountINR} for '${pujaDetailsContent[fd.pujaKey].title}' Puja.`;
+  showCustomConfirm(confirmMsg, async(ok)=>{ if(!ok) return; try{ await postToGoogleSheet({status:"initiated",puja:fd.pujaTitle,amount:fd.amountINR,payment_id:"",members:JSON.stringify(fd.members),name:fd.name,contact:"+91"+fd.contact,email:fd.email||"N/A",address:fd.address,whatsapp:"+91"+fd.whatsapp,timestamp:new Date().toISOString()}); }catch(e){} showMessage("Razorpay payment pop-up is loading... Please do not close the pop-up.","info"); try{ await openRazorpayCheckout(fd); }catch(err){ console.error(err); showCustomAlert("Payment failed due to an error. Please try again later."); const payload={status:"failed",puja:fd.pujaTitle,amount:fd.amountINR,payment_id:"",razorpay_error:err&&err.message?err.message:"unknown_error",members:JSON.stringify(fd.members),name:fd.name,contact:"+91"+fd.contact,email:fd.email||"N/A",address:fd.address,whatsapp:"+91"+fd.whatsapp,timestamp:new Date().toISOString()}; await postToGoogleSheet(payload); } });
+});
+const policyData={
+terms: `<h3>Terms & Conditions</h3><p>Welcome to Tara Seva.</p><p>Tara Seva provides online booking services for religious rituals, pujas, offerings, and related spiritual services conducted at Tarapith, West Bengal, India.</p><p>By using this website and making payment, you agree to these Terms & Conditions.</p><p>You are responsible for providing correct personal information, gotra details, contact number and delivery address.</p><p>Tara Seva reserves the right to refuse or cancel bookings due to incorrect information, fraud, technical issues or circumstances beyond reasonable control.</p><p>Puja schedules may vary due to temple requirements, festivals, weather conditions or religious considerations.</p><p>Any disputes shall be subject to the jurisdiction of West Bengal, India.</p>`,
+privacy: `<h3>Privacy Policy</h3><p>Tara Seva respects your privacy.</p><p>We collect your name, address, phone number, WhatsApp number and puja booking information solely for providing religious services and delivering prasad.</p><p>Your information is never sold or rented to third parties.</p><p>Information may be shared only with payment processors, courier partners or authorities when legally required.</p><p>Payments are securely processed through Razorpay. We do not store card or banking information.</p><p>For privacy-related concerns contact us at +91 7001531377.</p>`,
+refund: `<h3>Refund & Cancellation Policy</h3><p>Tara Seva provides customized religious services performed specifically on behalf of devotees.</p><p>Once a puja, ritual, sankalp or offering has been completed, cancellation or refund is not applicable.</p><p>Prasad and Ashirbad items are devotional and perishable in nature. Therefore cancellation is not possible after processing or dispatch.</p><p>Refunds are not available due to change of mind or personal reasons.</p><p>However, if payment is deducted multiple times, or payment succeeds but booking is not received because of a technical issue, the amount will be refunded after verification.</p><p>Approved refunds will be credited to the original payment method within 5-7 working days.</p>`,
+shipping: `<h3>Shipping & Delivery Policy</h3><p>Tara Seva delivers Prasad and Ashirbad boxes across India.</p><p>After completion of the puja, packages are normally dispatched within 2-3 business days.</p><p>Delivery is carried out through courier partners.</p><p>Most deliveries are completed within 5-7 working days after dispatch depending on destination and courier service availability.</p><p>Delivery delays may occur during festivals, public holidays, weather disruptions or unforeseen circumstances.</p><p>Please provide a complete and accurate shipping address and contact number.</p>`
+};
+function openPolicy(type){ document.getElementById("policyTitle").innerText={terms:"Terms & Conditions",privacy:"Privacy Policy",refund:"Refund & Cancellation Policy",shipping:"Shipping & Delivery Policy"}[type]; document.getElementById("policyContent").innerHTML=policyData[type]; document.getElementById("policyModal").classList.remove("hidden"); }
+function closePolicy(){ document.getElementById("policyModal").classList.add("hidden"); }
+document.addEventListener("click",function(e){ if(e.target.id==="policyModal"){ closePolicy(); } });
+</script>
+<a href="https://wa.me/917001531377?text=Namaste%2C%20Ami%20Tara%20Seva%20te%20Puja%20book%20korte%20chai" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"></a>
 </body>
 </html>
